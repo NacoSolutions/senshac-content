@@ -1,0 +1,62 @@
+{
+	"title": "O-Optica",
+	"description": "Ulleres de culte, esperit de biblioteca. Una picada d’ullet a aquells nerds que saben el que busquen. Naming, concepte espacial i interiorisme.",
+	"slug": "o-optica",
+	"publishDate": "2026-02-01T00:00:00.000Z",
+	"tags": [
+		"Botiga d’ulleres de marca"
+	],
+	"showTags": true,
+	"featured": false,
+	"draft": false,
+	"blocks": [
+		{
+			"_template": "media",
+			"variant": "banner",
+			"mediaId": "projects/index/o-optica-sketch",
+			"alt": "Esbós conceptual de l’espai de l’òptica O-Optica"
+		},
+		{
+			"_template": "details",
+			"title": "O-Optica",
+			"subtitle": "Ulleres de culte, esperit de biblioteca. Una picada d’ullet a aquells nerds que saben el que busquen. Naming, concepte espacial i interiorisme.",
+			"services": "Naming, Concepte espacial, Interiorisme",
+			"servicesLabel": "SERVEIS",
+			"category": "BOTIGA D’ULLERES DE MARCA",
+			"categoryLabel": "CATEGORIA"
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "Pròximament",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Estem preparant el cas d’estudi complet d’O-Optica, un projecte de naming, concepte espacial i interiorisme per a una botiga d’ulleres de marca amb esperit de biblioteca."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Molt aviat compartirem la història completa, els materials i les solucions espacials. Si estàs donant forma a un nou espai comercial, parlem-ne."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "callout",
+			"text": "Explica’ns el teu projecte",
+			"link": "/ca/contact?mode=guided"
+		}
+	]
+}

@@ -1,10 +1,10 @@
 {
 	"title": "Cinquanta-Nou",
-	"description": "La reestructuración urbanística de un bar de barrio que ha decidido crecer.",
+	"description": "Transformation of an ordinary bar into a go-to sausage bar in a growing neighborhood.",
 	"slug": "cinquanta-nou",
 	"publishDate": "2024-01-12T00:00:00.000Z",
 	"tags": [
-		"Salchichería cervecería"
+		"Sausage bar"
 	],
 	"showTags": true,
 	"featured": false,
@@ -12,16 +12,21 @@
 	"blocks": [
 		{
 			"_template": "media",
-			"variant": "banner"
+			"variant": "banner",
+			"mediaId": "projects/index/cinquanta-nou-main",
+			"alt": "Interior of Cinquanta-Nou sausage bar"
 		},
 		{
+			"_template": "details",
 			"title": "Cinquanta-Nou",
-			"_template": "details"
+			"subtitle": "Transformation of an ordinary bar into a go-to sausage bar in a growing neighborhood.",
+			"category": "SAUSAGE BAR",
+			"categoryLabel": "CATEGORY"
 		},
 		{
-			"title": "BRIEF",
 			"_template": "text",
 			"variant": "brief",
+			"title": "In progress · Coming soon",
 			"body": {
 				"type": "root",
 				"children": [
@@ -30,26 +35,16 @@
 						"children": [
 							{
 								"type": "text",
-								"text": ""
+								"text": "This project is currently in progress and we are preparing its full case study."
 							}
 						]
-					}
-				]
-			}
-		},
-		{
-			"title": "CONCEPTO",
-			"_template": "text",
-			"variant": "concept",
-			"body": {
-				"type": "root",
-				"children": [
+					},
 					{
 						"type": "p",
 						"children": [
 							{
 								"type": "text",
-								"text": ""
+								"text": "Very soon we’ll share how we transformed an everyday neighborhood bar into a distinctive sausage bar designed to stand out in a fast-evolving urban area."
 							}
 						]
 					}
@@ -57,32 +52,9 @@
 			}
 		},
 		{
-			"title": "ESTRATEGIA",
-			"_template": "text",
-			"variant": "strategy",
-			"body": {
-				"type": "root",
-				"children": [
-					{
-						"type": "p",
-						"children": [
-							{
-								"type": "text",
-								"text": ""
-							}
-						]
-					}
-				]
-			}
-		},
-		{
-			"title": "COLABORADORES",
-			"list": [],
-			"_template": "credits"
-		},
-		{
-			"_template": "media",
-			"variant": "full"
+			"_template": "callout",
+			"text": "Tell us about your project",
+			"link": "/en/contact?mode=guided"
 		}
 	]
 }

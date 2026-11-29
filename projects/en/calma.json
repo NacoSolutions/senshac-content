@@ -1,0 +1,60 @@
+{
+	"title": "Calma",
+	"description": "Design for a family hotel room conceived to be enjoyed with family or friends, where sharing comes naturally and resting does too. In collaboration with Noordstudio_",
+	"slug": "calma",
+	"publishDate": "2026-03-01T00:00:00.000Z",
+	"tags": [
+		"INTERCIDEC 26 Competition"
+	],
+	"showTags": true,
+	"featured": false,
+	"draft": false,
+	"blocks": [
+		{
+			"_template": "media",
+			"variant": "banner",
+			"mediaId": "projects/index/calma-hero",
+			"alt": "Calma family hotel room proposal for the INTERCIDEC 2026 Awards in collaboration with Noordstudio_"
+		},
+		{
+			"_template": "details",
+			"title": "Calma",
+			"subtitle": "Design for a family hotel room conceived to be enjoyed with family or friends, where sharing comes naturally and resting does too. In collaboration with Noordstudio_",
+			"category": "INTERCIDEC 26 COMPETITION",
+			"categoryLabel": "CATEGORY"
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "Coming soon",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "We are currently preparing the full case study for Calma, awarded 2nd Honorable Mention at the INTERCIDEC 2026 Awards (Family Room Experience), developed in collaboration with Noordstudio_."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "We will share the complete concept, floor plans, and design details very soon. If you have a hospitality or commercial project in mind, we’d love to hear about it."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "callout",
+			"text": "Tell us about your project",
+			"link": "/en/contact?mode=guided"
+		}
+	]
+}

@@ -1,0 +1,62 @@
+{
+	"title": "O-Optica",
+	"description": "Cult eyewear, library spirit. A nod to those nerds who know exactly what they’re looking for. Naming, spatial concept, and interior design.",
+	"slug": "o-optica",
+	"publishDate": "2026-02-01T00:00:00.000Z",
+	"tags": [
+		"Designer eyewear boutique"
+	],
+	"showTags": true,
+	"featured": false,
+	"draft": false,
+	"blocks": [
+		{
+			"_template": "media",
+			"variant": "banner",
+			"mediaId": "projects/index/o-optica-sketch",
+			"alt": "Conceptual interior sketch for O-Optica eyewear boutique"
+		},
+		{
+			"_template": "details",
+			"title": "O-Optica",
+			"subtitle": "Cult eyewear, library spirit. A nod to those nerds who know exactly what they’re looking for. Naming, spatial concept, and interior design.",
+			"services": "Naming, Spatial concept, Interior design",
+			"servicesLabel": "SERVICES",
+			"category": "DESIGNER EYEWEAR BOUTIQUE",
+			"categoryLabel": "CATEGORY"
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "Coming soon",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "We are currently preparing the full case study for O-Optica, a naming, spatial concept, and interior design project for a designer eyewear boutique with a library spirit."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Very soon we’ll share the full story, materials, and spatial solutions. If you’re shaping a new retail space, let’s talk."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "callout",
+			"text": "Tell us about your project",
+			"link": "/en/contact?mode=guided"
+		}
+	]
+}
