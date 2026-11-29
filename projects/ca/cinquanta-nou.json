@@ -1,10 +1,10 @@
 {
 	"title": "Cinquanta-Nou",
-	"description": "La reestructuración urbanística de un bar de barrio que ha decidido crecer.",
+	"description": "Transformació d’un bar corrent en una salsitxeria de referència en una àrea en creixement.",
 	"slug": "cinquanta-nou",
 	"publishDate": "2024-01-12T00:00:00.000Z",
 	"tags": [
-		"Salchichería cervecería"
+		"Salsitxeria"
 	],
 	"showTags": true,
 	"featured": false,
@@ -12,16 +12,21 @@
 	"blocks": [
 		{
 			"_template": "media",
-			"variant": "banner"
+			"variant": "banner",
+			"mediaId": "projects/index/cinquanta-nou-main",
+			"alt": "Interior de la salsitxeria Cinquanta-Nou"
 		},
 		{
+			"_template": "details",
 			"title": "Cinquanta-Nou",
-			"_template": "details"
+			"subtitle": "Transformació d’un bar corrent en una salsitxeria de referència en una àrea en creixement.",
+			"category": "SALSITXERIA",
+			"categoryLabel": "CATEGORIA"
 		},
 		{
-			"title": "BRIEF",
 			"_template": "text",
 			"variant": "brief",
+			"title": "En procés · Pròximament",
 			"body": {
 				"type": "root",
 				"children": [
@@ -30,26 +35,16 @@
 						"children": [
 							{
 								"type": "text",
-								"text": ""
+								"text": "Aquest projecte es troba en procés i estem preparant-ne el cas d’estudi complet."
 							}
 						]
-					}
-				]
-			}
-		},
-		{
-			"title": "CONCEPTO",
-			"_template": "text",
-			"variant": "concept",
-			"body": {
-				"type": "root",
-				"children": [
+					},
 					{
 						"type": "p",
 						"children": [
 							{
 								"type": "text",
-								"text": ""
+								"text": "Molt aviat compartirem com vam transformar un bar corrent en una salsitxeria amb identitat pròpia pensada per destacar en un entorn urbà en plena evolució."
 							}
 						]
 					}
@@ -57,32 +52,9 @@
 			}
 		},
 		{
-			"title": "ESTRATEGIA",
-			"_template": "text",
-			"variant": "strategy",
-			"body": {
-				"type": "root",
-				"children": [
-					{
-						"type": "p",
-						"children": [
-							{
-								"type": "text",
-								"text": ""
-							}
-						]
-					}
-				]
-			}
-		},
-		{
-			"title": "COLABORADORES",
-			"list": [],
-			"_template": "credits"
-		},
-		{
-			"_template": "media",
-			"variant": "full"
+			"_template": "callout",
+			"text": "Explica’ns el teu projecte",
+			"link": "/ca/contact?mode=guided"
 		}
 	]
 }

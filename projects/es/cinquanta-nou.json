@@ -1,10 +1,10 @@
 {
 	"title": "Cinquanta-Nou",
-	"description": "La reestructuración urbanística de un bar de barrio que ha decidido crecer.",
+	"description": "Transformación de un bar corriente a una salchichería de referencia en un área en crecimiento.",
 	"slug": "cinquanta-nou",
 	"publishDate": "2024-01-12T00:00:00.000Z",
 	"tags": [
-		"Salchichería cervecería"
+		"Salchichería"
 	],
 	"showTags": true,
 	"featured": false,
@@ -12,16 +12,21 @@
 	"blocks": [
 		{
 			"_template": "media",
-			"variant": "banner"
+			"variant": "banner",
+			"mediaId": "projects/index/cinquanta-nou-main",
+			"alt": "Interior de la salchichería Cinquanta-Nou"
 		},
 		{
+			"_template": "details",
 			"title": "Cinquanta-Nou",
-			"_template": "details"
+			"subtitle": "Transformación de un bar corriente a una salchichería de referencia en un área en crecimiento.",
+			"category": "SALCHICHERÍA",
+			"categoryLabel": "CATEGORÍA"
 		},
 		{
-			"title": "BRIEF",
 			"_template": "text",
 			"variant": "brief",
+			"title": "En proceso · Próximamente",
 			"body": {
 				"type": "root",
 				"children": [
@@ -30,26 +35,16 @@
 						"children": [
 							{
 								"type": "text",
-								"text": ""
+								"text": "Este proyecto se encuentra en proceso y estamos preparando su caso de estudio completo."
 							}
 						]
-					}
-				]
-			}
-		},
-		{
-			"title": "CONCEPTO",
-			"_template": "text",
-			"variant": "concept",
-			"body": {
-				"type": "root",
-				"children": [
+					},
 					{
 						"type": "p",
 						"children": [
 							{
 								"type": "text",
-								"text": ""
+								"text": "Muy pronto compartiremos cómo transformamos un bar corriente en una salchichería con identidad propia pensada para destacar en un entorno urbano en plena evolución."
 							}
 						]
 					}
@@ -57,32 +52,9 @@
 			}
 		},
 		{
-			"title": "ESTRATEGIA",
-			"_template": "text",
-			"variant": "strategy",
-			"body": {
-				"type": "root",
-				"children": [
-					{
-						"type": "p",
-						"children": [
-							{
-								"type": "text",
-								"text": ""
-							}
-						]
-					}
-				]
-			}
-		},
-		{
-			"title": "COLABORADORES",
-			"list": [],
-			"_template": "credits"
-		},
-		{
-			"_template": "media",
-			"variant": "full"
+			"_template": "callout",
+			"text": "Cuéntanos tu proyecto",
+			"link": "/es/contact?mode=guided"
 		}
 	]
 }

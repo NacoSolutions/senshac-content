@@ -1,0 +1,60 @@
+{
+	"title": "Calma",
+	"description": "Disseny per a una habitació familiar d’hotel concebuda per gaudir en família o entre amics, on compartir és fàcil, i descansar també. En col·laboració amb Noordstudio_",
+	"slug": "calma",
+	"publishDate": "2026-03-01T00:00:00.000Z",
+	"tags": [
+		"Concurs INTERCIDEC 26"
+	],
+	"showTags": true,
+	"featured": false,
+	"draft": false,
+	"blocks": [
+		{
+			"_template": "media",
+			"variant": "banner",
+			"mediaId": "projects/index/calma-hero",
+			"alt": "Habitació familiar d’hotel Calma, proposta per al concurs INTERCIDEC 2026 en col·laboració amb Noordstudio_"
+		},
+		{
+			"_template": "details",
+			"title": "Calma",
+			"subtitle": "Disseny per a una habitació familiar d’hotel concebuda per gaudir en família o entre amics, on compartir és fàcil, i descansar també. En col·laboració amb Noordstudio_",
+			"category": "CONCURS INTERCIDEC 26",
+			"categoryLabel": "CATEGORIA"
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "Pròximament",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Estem preparant el cas d’estudi complet de Calma, projecte guardonat amb el 2n Accèssit als Premis INTERCIDEC 2026 (Family Room Experience), desenvolupat en col·laboració amb Noordstudio_."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Molt aviat compartirem la memòria completa, els plànols i els detalls d’aquesta proposta. Si tens un projecte hoteler o comercial entre mans, ens encantarà conèixer-lo."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "callout",
+			"text": "Explica’ns el teu projecte",
+			"link": "/ca/contact?mode=guided"
+		}
+	]
+}
