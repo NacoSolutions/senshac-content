@@ -34,6 +34,11 @@
     "phone": "+34 661 661 426",
     "phoneLink": "+34661661426",
     "consultationBookingUrl": "https://cal.com/senshac/consultoria-estrategica?embed=true&theme=light",
+    "consultationBookingUrls": {
+      "es": "https://cal.com/senshac/consultoria-estrategica?embed=true&theme=light",
+      "ca": "https://cal.com/senshac/consultoria-estrategica-ca?embed=true&theme=light",
+      "en": "https://cal.com/senshac/strategic-consultation?embed=true&theme=light"
+    },
     "location": {
       "city": "Barcelona",
       "country": "ES"
