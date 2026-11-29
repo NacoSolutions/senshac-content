@@ -1,0 +1,62 @@
+{
+	"title": "O-Optica",
+	"description": "Gafas de culto, espíritu de biblioteca. Un guiño a esos nerds que saben lo que buscan. Naming, concepto espacial e interiorismo.",
+	"slug": "o-optica",
+	"publishDate": "2026-02-01T00:00:00.000Z",
+	"tags": [
+		"Tienda de gafas de marca"
+	],
+	"showTags": true,
+	"featured": false,
+	"draft": false,
+	"blocks": [
+		{
+			"_template": "media",
+			"variant": "banner",
+			"mediaId": "projects/index/o-optica-sketch",
+			"alt": "Boceto conceptual del espacio de la óptica O-Optica"
+		},
+		{
+			"_template": "details",
+			"title": "O-Optica",
+			"subtitle": "Gafas de culto, espíritu de biblioteca. Un guiño a esos nerds que saben lo que buscan. Naming, concepto espacial e interiorismo.",
+			"services": "Naming, Concepto espacial, Interiorismo",
+			"servicesLabel": "SERVICIOS",
+			"category": "TIENDA DE GAFAS DE MARCA",
+			"categoryLabel": "CATEGORÍA"
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "Próximamente",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Estamos preparando el caso de estudio completo de O-Optica, un proyecto de naming, concepto espacial e interiorismo para una tienda de gafas de marca con espíritu de biblioteca."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Muy pronto compartiremos la historia completa, materiales y soluciones espaciales. Si estás dando forma a un nuevo espacio comercial, hablemos."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "callout",
+			"text": "Cuéntanos tu proyecto",
+			"link": "/es/contact?mode=guided"
+		}
+	]
+}
