@@ -1,7 +1,12 @@
 {
 	"title": "Servicios - Sens*Hac",
 	"description": "Nuestro método de interiorismo estratégico, desde el diagnóstico de marca hasta la apertura.",
-	"chrome": { "header": { "scrolling": "transparent-dark", "atFinal": "opaque-light" } },
+	"chrome": {
+		"header": {
+			"scrolling": "transparent-dark",
+			"atFinal": "opaque-light"
+		}
+	},
 	"blocks": [
 		{
 			"mediaId": "reference-intake/services/intro",
@@ -40,7 +45,7 @@
 								"children": [
 									{
 										"type": "text",
-										"text": "Sesión intensiva de dos horas con entrega de dosier 72h después.",
+										"text": "Sesión intensiva de 90 minutos por 295 € + IVA, con entrega de dosier 72h después.",
 										"bold": true
 									}
 								]
@@ -126,7 +131,20 @@
 			"_template": "showcase"
 		},
 		{
-			"intro": { "type": "root", "children": [{ "type": "h2", "children": [{ "type": "text", "text": "El paso a paso: de la estrategia a la apertura." }] }] },
+			"intro": {
+				"type": "root",
+				"children": [
+					{
+						"type": "h2",
+						"children": [
+							{
+								"type": "text",
+								"text": "El paso a paso: de la estrategia a la apertura."
+							}
+						]
+					}
+				]
+			},
 			"items": [
 				{
 					"number": "01",
@@ -143,7 +161,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Identificación de desafíos comerciales y objetivos de crecimiento."
+												"text": "Diagnóstico de la percepción de marca, qué funciona y qué debe mejorar en términos de operatividad y experiencia del cliente."
 											}
 										]
 									}
@@ -160,7 +178,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Estudio preliminar de la capacidad del local para asegurar que responde a tu modelo de negocio."
+												"text": "Elaboración de una estrategia espacial basada en las necesidades de tu negocio y marca."
 											}
 										]
 									}
@@ -184,7 +202,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Aplicación del branding y tus valores a la arquitectura interior."
+												"text": "Diseñamos el recorrido del cliente y una atmósfera visual capaz de hacer que tu negocio destaque y refleje la identidad de marca."
 											}
 										]
 									}
@@ -201,7 +219,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Planificación de la distribución operativa, recorrido de venta y zonas calientes."
+												"text": "Completamos el proyecto con la selección de mobiliario, iluminación y materiales, y el diseño de piezas a medida."
 											}
 										]
 									}
@@ -218,7 +236,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Conceptualización de mobiliario, iluminación y selección de materiales."
+												"text": "Representamos tu espacio en 3D con un alto nivel de detalle para que puedas visualizarlo y tomar decisiones antes de ejecutarlo."
 											}
 										]
 									}
@@ -259,7 +277,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Planimetría detallada para constructores e industriales."
+												"text": "Documentación y Planimetría: Elaboramos una memoria de actuaciones, planos generales, detalles constructivos, libro de acabados y lo que aplique."
 											}
 										]
 									}
@@ -276,7 +294,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Desglose económico de materiales, mobiliario e industriales."
+												"text": "Mediciones y presupuestos: Construimos el estado de mediciones y presupuestos desglosados por partidas con nuestros industriales y proveedores."
 											}
 										]
 									}
@@ -317,7 +335,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Centralizamos la comunicación entre tus necesidades y el equipo técnico."
+												"text": "Un solo interlocutor: Centralizamos la comunicación entre tus necesidades, el proyecto y los distintos equipos implicados en la ejecución."
 											}
 										]
 									}
@@ -334,7 +352,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Visitas periódicas para comprobar detalles técnicos y acabados."
+												"text": "Supervisión obra y coordinamos montaje con visitas periódicas para comprobar la correcta ejecución de los detalles interiores, materiales y acabados."
 											}
 										]
 									}
@@ -351,7 +369,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Verificamos la calidad y la fidelidad estética proyectada para tu marca."
+												"text": "Control de calidad final: Revisamos el resultado final para asegurar la calidad de la ejecución y la fidelidad del espacio a la identidad de tu marca."
 											}
 										]
 									}
