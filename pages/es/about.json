@@ -88,6 +88,12 @@
 			}
 		},
 		{
+			"_template": "media",
+			"variant": "full",
+			"mediaId": "reference-intake/editorial/monochrome-shop-interior-sketch",
+			"alt": "Boceto en blanco y negro de un interior comercial"
+		},
+		{
 			"_template": "text",
 			"title": "TRAYECTORIA",
 			"headingLevel": "h2",
@@ -98,6 +104,12 @@
 			"mediaId": "reference-intake/conocenos/la-trobada",
 			"imageAlt": "Interior del espacio La Trobada",
 			"placeholderLabel": "Imagen de La Trobada pendiente"
+		},
+		{
+			"_template": "media",
+			"variant": "full",
+			"mediaId": "reference-intake/editorial/crushed-rock",
+			"alt": "Muestra de piedra natural beige con vetas y textura irregular"
 		},
 		{
 			"_template": "list",
