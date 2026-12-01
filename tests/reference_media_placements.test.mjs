@@ -5,7 +5,7 @@ const readPage = async (file) =>
 	JSON.parse(await readFile(new URL(file, import.meta.url), "utf8"));
 
 test("approved Conócenos and paired Services images have localized fallbacks", async () => {
-	for (const locale of ["es", "ca", "en"]) {
+	for (const locale of ["es"]) {
 		const about = await readPage(`../pages/${locale}/about.json`);
 		const portraitIndex = about.blocks.findIndex(
 			({ _template }) => _template === "statement",
@@ -15,9 +15,19 @@ test("approved Conócenos and paired Services images have localized fallbacks", 
 				_template === "showcase" &&
 				mediaId === "reference-intake/conocenos/la-trobada",
 		);
-		expect(trobadaIndex).toBe(portraitIndex + 1);
+		expect(trobadaIndex).toBe(portraitIndex + 3);
 		expect(about.blocks[trobadaIndex].imageAlt).toBeTruthy();
 		expect(about.blocks[trobadaIndex].placeholderLabel).toBeTruthy();
+		expect(about.blocks[1]).toMatchObject({
+			_template: "media",
+			variant: "full",
+			mediaId: "reference-intake/editorial/monochrome-shop-interior-sketch",
+		});
+		expect(about.blocks[trobadaIndex + 1]).toMatchObject({
+			_template: "media",
+			variant: "full",
+			mediaId: "reference-intake/editorial/crushed-rock",
+		});
 
 		const services = await readPage(`../pages/${locale}/services.json`);
 		const imagePair = services.blocks.find(

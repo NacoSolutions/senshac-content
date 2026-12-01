@@ -88,16 +88,28 @@
 			}
 		},
 		{
-			"_template": "showcase",
-			"mediaId": "reference-intake/conocenos/la-trobada",
-			"imageAlt": "Interior del espacio La Trobada",
-			"placeholderLabel": "Imagen de La Trobada pendiente"
+			"_template": "media",
+			"variant": "full",
+			"mediaId": "reference-intake/editorial/monochrome-shop-interior-sketch",
+			"alt": "Boceto en blanco y negro de un interior comercial"
 		},
 		{
 			"_template": "text",
 			"title": "TRAYECTORIA",
 			"headingLevel": "h2",
 			"body": "Antes de graduarme en la Massana, estudié Geología entre Barcelona y Noruega. Una etapa que forjó mi mirada analítica y que acabó por fortalecer y madurar mi creatividad.\n\nSens*hac empezó tras varios años colaborando con otros diseñadores. Fue con la llegada de mi segundo hijo cuando realmente nació este proyecto de vida: el estudio desde donde ayudo a empresarios con ideas e ilusión a materializar sus espacios y convertirlos en herramientas de venta y crecimiento."
+		},
+		{
+			"_template": "showcase",
+			"mediaId": "reference-intake/conocenos/la-trobada",
+			"imageAlt": "Interior del espacio La Trobada",
+			"placeholderLabel": "Imagen de La Trobada pendiente"
+		},
+		{
+			"_template": "media",
+			"variant": "full",
+			"mediaId": "reference-intake/editorial/crushed-rock",
+			"alt": "Muestra de piedra natural beige con vetas y textura irregular"
 		},
 		{
 			"_template": "list",
@@ -129,9 +141,9 @@
 		},
 		{
 			"_template": "text",
-			"title": "¿Tienes un negocio entre manos?",
+			"title": "¿Tienes un proyecto entre manos?",
 			"headingLevel": "h2",
-			"body": "¿Estás pensando en abrir, renovar o dar un nuevo impulso a tu espacio? Cuéntame qué tienes en mente y hablemos de cómo podemos darle forma."
+			"body": "¿Estás pensando en abrir, renovar o dar un nuevo impulso a tu espacio? Dinos qué tienes en mente y hablemos de cómo podemos darle forma."
 		},
 		{
 			"_template": "callout",
