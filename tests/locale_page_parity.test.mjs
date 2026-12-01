@@ -70,6 +70,18 @@ test("studio pages include the localized founder story, recognitions, and contac
 			expected[locale].intro,
 		);
 		expect(page.blocks[4].items).toHaveLength(4);
+		expect(page.blocks[4].items.map(({ title }) => title)).toEqual([
+			"INTERCIDEC 2026",
+			"ARGO AWARDS (UAB), 2021",
+			"PREMIOS EXTRAORDINARIOS, 2021",
+			"PREMIOS CODIC, 2021",
+		]);
+		expect(page.blocks[4].items[2].text).toBe(
+			"Mención de Honor en los Premios Extraordinarios de Artes Plásticas y Diseño.",
+		);
+		expect(page.blocks[4].items[3].text).toBe(
+			"Finalista en la 23ª edición de los Premios CODIC, por Agua, una dosis de realidad",
+		);
 		expect(page.blocks.at(-1)).toMatchObject({
 			_template: "callout",
 			link: `/${locale}/contact?mode=guided`,
