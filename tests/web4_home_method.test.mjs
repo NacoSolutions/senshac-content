@@ -85,7 +85,7 @@ test("localized home process copy uses PDF inline emphasis without changing word
 });
 
 test("localized homepages follow the PDF order and preserve confirmed content", async () => {
-	const rudeTitles = { es: "INDENTIDAD DE RUDE", ca: "IDENTITAT DE RUDE", en: "RUDE BRAND IDENTITY" };
+	const rudeTitles = { es: "IDENTIDAD DE RUDE", ca: "IDENTITAT DE RUDE", en: "RUDE BRAND IDENTITY" };
 	const heroCopy = {
 		es: ["Diseñamos espacios para marcas\nque tienen algo que decir.", "Espacio, Identidad de Marca & Estrategia.", "Conócenos"],
 		ca: ["Dissenyem espais per a marques\nque tenen alguna cosa a dir.", "Espai, Identitat de Marca & Estratègia.", "Coneix-nos"],
