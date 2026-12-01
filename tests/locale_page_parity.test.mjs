@@ -9,7 +9,7 @@ const readPage = async (locale, page) =>
 		),
 	);
 
-const studioOrder = ["statement", "media", "text", "showcase", "media", "list", "text", "text", "callout"];
+const studioOrder = ["statement", "media", "text", "media", "list", "text", "showcase", "text", "callout"];
 const localizedStudioOrder = ["statement", "showcase", "text", "list", "text", "text", "callout"];
 
 test("English and Catalan about and contact pages retain Spanish structure and media", async () => {
@@ -57,7 +57,7 @@ test("studio pages include the localized founder story, recognitions, and contac
 			variant: "full",
 			mediaId: "reference-intake/editorial/monochrome-shop-interior-sketch",
 		});
-		expect(page.blocks[4]).toMatchObject({
+		expect(page.blocks[3]).toMatchObject({
 			_template: "media",
 			variant: "full",
 			mediaId: "reference-intake/editorial/crushed-rock",
@@ -69,7 +69,7 @@ test("studio pages include the localized founder story, recognitions, and contac
 		expect(JSON.stringify(page.blocks[0].content)).toContain(
 			expected[locale].intro,
 		);
-		expect(page.blocks[5].items).toHaveLength(4);
+		expect(page.blocks[4].items).toHaveLength(4);
 		expect(page.blocks.at(-1)).toMatchObject({
 			_template: "callout",
 			link: `/${locale}/contact?mode=guided`,

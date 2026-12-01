@@ -15,7 +15,10 @@ test("approved Conócenos and paired Services images have localized fallbacks", 
 				_template === "showcase" &&
 				mediaId === "reference-intake/conocenos/la-trobada",
 		);
-		expect(trobadaIndex).toBe(portraitIndex + 3);
+		const propositionIndex = about.blocks.findIndex(
+			({ title }) => title === "¿POR QUÉ TRABAJAR CON SENS*HAC?",
+		);
+		expect(trobadaIndex).toBe(propositionIndex + 1);
 		expect(about.blocks[trobadaIndex].imageAlt).toBeTruthy();
 		expect(about.blocks[trobadaIndex].placeholderLabel).toBeTruthy();
 		expect(about.blocks[1]).toMatchObject({
@@ -23,7 +26,7 @@ test("approved Conócenos and paired Services images have localized fallbacks", 
 			variant: "full",
 			mediaId: "reference-intake/editorial/monochrome-shop-interior-sketch",
 		});
-		expect(about.blocks[trobadaIndex + 1]).toMatchObject({
+		expect(about.blocks[3]).toMatchObject({
 			_template: "media",
 			variant: "full",
 			mediaId: "reference-intake/editorial/crushed-rock",
