@@ -100,12 +100,6 @@
 			"body": "Antes de graduarme en la Massana, estudié Geología entre Barcelona y Noruega. Una etapa que forjó mi mirada analítica y que acabó por fortalecer y madurar mi creatividad.\n\nSens*hac empezó tras varios años colaborando con otros diseñadores. Fue con la llegada de mi segundo hijo cuando realmente nació este proyecto de vida: el estudio desde donde ayudo a empresarios con ideas e ilusión a materializar sus espacios y convertirlos en herramientas de venta y crecimiento."
 		},
 		{
-			"_template": "showcase",
-			"mediaId": "reference-intake/conocenos/la-trobada",
-			"imageAlt": "Interior del espacio La Trobada",
-			"placeholderLabel": "Imagen de La Trobada pendiente"
-		},
-		{
 			"_template": "media",
 			"variant": "full",
 			"mediaId": "reference-intake/editorial/crushed-rock",
@@ -138,6 +132,12 @@
 			"title": "¿POR QUÉ TRABAJAR CON SENS*HAC?",
 			"headingLevel": "h2",
 			"body": "Destacamos por el trato personal, de tú a tú, y por nuestra capacidad técnica para crear narrativas de marca únicas, trasladando tu esencia al espacio sin diluirla. Lo logramos formando un equipo de especialistas a la medida de tu proyecto. Actuamos de puente entre todas las disciplinas y agentes; así, al contar con un único interlocutor, garantizamos que cada decisión de diseño responda a los objetivos de tu negocio."
+		},
+		{
+			"_template": "showcase",
+			"mediaId": "reference-intake/conocenos/la-trobada",
+			"imageAlt": "Interior del espacio La Trobada",
+			"placeholderLabel": "Imagen de La Trobada pendiente"
 		},
 		{
 			"_template": "text",
