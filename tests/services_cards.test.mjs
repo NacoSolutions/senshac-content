@@ -30,7 +30,7 @@ test("Spanish services cards match WEB SERVICES.indd names, copy, and actions", 
 	).toEqual([
 		{
 			title: "CONSULTORÍA ESTRATÉGICA",
-			text: "Sesión intensiva de dos horas con entrega de dosier 72h después.\nUna auditoría de tu espacio para detectar oportunidades y tomar decisiones estratégicas.",
+			text: "Sesión intensiva de 90 minutos por 295 € + IVA, con entrega de dosier 72h después.\nUna auditoría de tu espacio para detectar oportunidades y tomar decisiones estratégicas.",
 			action: "Agenda sesión ↗",
 			href: "/es/methods/consultation",
 		},
@@ -47,4 +47,20 @@ test("Spanish services cards match WEB SERVICES.indd names, copy, and actions", 
 			href: "/es/contact?service=integral",
 		},
 	]);
+});
+
+test("Catalan and English strategic consultation cards state the 90-minute, 295 EUR offer", async () => {
+	for (const [locale, title, offer] of [
+		["ca", "CONSULTORIA ESTRATÈGICA", "Sessió intensiva de 90 minuts per 295 € + IVA, amb lliurament de dossier 72 h després."],
+		["en", "STRATEGIC CONSULTATION", "An intensive 90-minute session for €295 + VAT, with a dossier delivered 72 hours later."],
+	]) {
+		const page = JSON.parse(
+			await readFile(new URL(`../pages/${locale}/services.json`, import.meta.url), "utf8"),
+		);
+		const list = page.blocks.find(
+			(block) => block._template === "list" && block.items?.some((item) => item.title === title),
+		);
+		const card = list?.items.find((item) => item.title === title);
+		expect(richText(card?.text).split("\n")[0]).toBe(offer);
+	}
 });
