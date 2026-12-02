@@ -88,16 +88,22 @@
 			}
 		},
 		{
-			"_template": "showcase",
-			"mediaId": "reference-intake/conocenos/la-trobada",
-			"imageAlt": "Interior de l’espai La Trobada",
-			"placeholderLabel": "Imatge de La Trobada pendent"
+			"_template": "media",
+			"variant": "full",
+			"mediaId": "reference-intake/editorial/monochrome-shop-interior-sketch",
+			"alt": "Bocet en blanc i negre d’un interior comercial"
 		},
 		{
 			"_template": "text",
 			"title": "TRAJECTÒRIA",
 			"headingLevel": "h2",
 			"body": "Abans de graduar-me a la Massana, vaig estudiar Geologia entre Barcelona i Noruega. Aquella etapa va forjar la meva mirada analítica i va acabar enfortint i madurant la meva creativitat.\n\nSens*hac va començar després de diversos anys col·laborant amb altres dissenyadors. Amb l’arribada del meu segon fill va néixer de debò aquest projecte de vida: l’estudi des d’on ajudo empresaris amb idees i il·lusió a materialitzar els seus espais i convertir-los en eines de venda i creixement."
+		},
+		{
+			"_template": "media",
+			"variant": "full",
+			"mediaId": "reference-intake/editorial/crushed-rock",
+			"alt": "Mostra de pedra natural beix amb vetes i textura irregular"
 		},
 		{
 			"_template": "list",
@@ -126,6 +132,12 @@
 			"title": "PER QUÈ TREBALLAR AMB SENS*HAC?",
 			"headingLevel": "h2",
 			"body": "Ens distingim pel tracte personal, de tu a tu, i per la capacitat tècnica de crear narratives de marca úniques, traslladant la teva essència a l’espai sense diluir-la. Ho aconseguim formant un equip d’especialistes a la mida del teu projecte. Fem de pont entre totes les disciplines i agents; així, amb un únic interlocutor, garantim que cada decisió de disseny respongui als objectius del teu negoci."
+		},
+		{
+			"_template": "showcase",
+			"mediaId": "reference-intake/conocenos/la-trobada",
+			"imageAlt": "Interior de l’espai La Trobada",
+			"placeholderLabel": "Imatge de La Trobada pendent"
 		},
 		{
 			"_template": "text",
