@@ -1,10 +1,10 @@
 {
 	"title": "Calma",
-	"description": "Diseño para una habitación familiar de hotel concebida para disfrutar en familia o entre amigos, donde compartir es fácil, y descansar también. En colaboración con Noordstudio_",
+	"description": "Diseño de una habitación familiar de hotel de 50 m² donde compartir es fácil y descansar también. Propuesta presentada con Noordstudio_ y galardonada con el 2º Accésit en los Premios INTERCIDEC 2026: Family Room Experience.",
 	"slug": "calma",
 	"publishDate": "2026-03-01T00:00:00.000Z",
 	"tags": [
-		"Concurso INTERCIDEC 26"
+		"Concurso INTERCIDEC 2026"
 	],
 	"showTags": true,
 	"featured": false,
@@ -13,20 +13,24 @@
 		{
 			"_template": "media",
 			"variant": "banner",
-			"mediaId": "projects/index/calma-hero",
-			"alt": "Habitación familiar de hotel Calma, propuesta para el concurso INTERCIDEC 2026 en colaboración con Noordstudio_"
+			"mediaId": "projects/calma/cover",
+			"alt": "Habitación familiar de hotel Calma, propuesta presentada con Noordstudio_ para los Premios INTERCIDEC 2026"
 		},
 		{
 			"_template": "details",
 			"title": "Calma",
-			"subtitle": "Diseño para una habitación familiar de hotel concebida para disfrutar en familia o entre amigos, donde compartir es fácil, y descansar también. En colaboración con Noordstudio_",
-			"category": "CONCURSO INTERCIDEC 26",
-			"categoryLabel": "CATEGORÍA"
+			"subtitle": "Diseño de una habitación familiar de hotel de 50 m² donde compartir es fácil y descansar también. Propuesta presentada con Noordstudio_ y galardonada con el 2º Accésit en los Premios INTERCIDEC 2026: Family Room Experience.",
+			"category": "CONCURSO INTERCIDEC 2026",
+			"categoryLabel": "CATEGORÍA",
+			"area": "50 m²",
+			"areaLabel": "SUPERFICIE",
+			"services": "Concepto espacial, Diseño de interiores",
+			"servicesLabel": "SERVICIOS"
 		},
 		{
 			"_template": "text",
 			"variant": "brief",
-			"title": "Próximamente",
+			"title": "EL PROYECTO",
 			"body": {
 				"type": "root",
 				"children": [
@@ -35,7 +39,7 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "Estamos preparando el caso de estudio completo de Calma, proyecto galardonado con el 2º Accésit en los Premios INTERCIDEC 2026 (Family Room Experience), desarrollado en colaboración con Noordstudio_."
+								"text": "Calma es el concepto de una habitación familiar de hotel concebida para disfrutar en familia o entre amigos, donde compartir es fácil, y descansar también."
 							}
 						]
 					},
@@ -44,12 +48,175 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "Muy pronto compartiremos la memoria completa, planos y detalles de esta propuesta. Si tienes un proyecto hotelero o comercial entre manos, nos encantará conocerlo."
+								"text": "El objetivo: diseñar una habitación compartida que favorezca la convivencia sin renunciar a la intimidad, ofreciendo a cada huésped un espacio propio y una experiencia de confort superior a la de su propio hogar."
 							}
 						]
 					}
 				]
 			}
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "NECESIDADES DE NEGOCIO",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Resolver la estancia para familias, especialmente con hijos menores, así como para huéspedes que viajan en grupo. Este enfoque permite captar un segmento de alta demanda, impulsando la ocupación y maximizando la rentabilidad por habitación (RevPAR)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "text",
+			"variant": "concept",
+			"title": "CONCEPTO E IDENTIDAD",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Encajamos Calma en el Mediterráneo, cuya esencia llevamos al espacio a través de la luz, los materiales y las texturas propias del litoral."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Calma busca transmitir serenidad y sofisticación. El diseño construye una experiencia táctil basada en una paleta cromática vibrante (verdes, marrones, beiges y magentas) con acentos en acero cepillado."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Materialidad y contraste: La madera natural aporta calidez a las zonas de descanso, mientras que la madera tintada define los espacios compartidos. Se combinan materiales artesanales, como la terracota y la pintura a la cal, con soluciones técnicas de alta resistencia, fácil limpieza y textiles ignífugos y lavables de Vescom y Glamora."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 3,
+			"images": [
+				{
+					"mediaId": "projects/calma/materiales",
+					"alt": "Materiales y paleta cromática de Calma"
+				},
+				{
+					"mediaId": "projects/calma/1",
+					"alt": "Vista general del espacio compartido de Calma"
+				}
+			]
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "ESTRATEGIA ESPACIAL",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo. La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La distribución se articula así mediante un gradiente de privacidad que va de izquierda a derecha —del área común a la zona privada— y se materializa con dos circuitos de paso independientes que garantizan una circulación fluida y sin interferencias."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 2,
+			"images": [
+				{
+					"mediaId": "projects/calma/plan",
+					"alt": "Plano de distribución de la habitación familiar Calma"
+				},
+				{
+					"mediaId": "projects/calma/ejes",
+					"alt": "Esquema de circulación y ejes de la propuesta Calma"
+				}
+			]
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "DISTRIBUCIÓN Y CONFORT",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios. Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 2,
+			"images": [
+				{
+					"mediaId": "projects/calma/23",
+					"alt": "Soluciones de almacenamiento en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/24",
+					"alt": "Armarios y almacenaje integrado de Calma"
+				}
+			]
 		},
 		{
 			"_template": "callout",

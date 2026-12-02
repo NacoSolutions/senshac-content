@@ -1,10 +1,10 @@
 {
 	"title": "Calma",
-	"description": "Design for a family hotel room conceived to be enjoyed with family or friends, where sharing comes naturally and resting does too. In collaboration with Noordstudio_",
+	"description": "Design for a 50 m² family hotel room where sharing comes naturally and resting does too. Proposal presented with Noordstudio_ and awarded 2nd Honorable Mention at the INTERCIDEC 2026 Awards: Family Room Experience.",
 	"slug": "calma",
 	"publishDate": "2026-03-01T00:00:00.000Z",
 	"tags": [
-		"INTERCIDEC 26 Competition"
+		"INTERCIDEC 2026 Competition"
 	],
 	"showTags": true,
 	"featured": false,
@@ -13,20 +13,24 @@
 		{
 			"_template": "media",
 			"variant": "banner",
-			"mediaId": "projects/index/calma-hero",
-			"alt": "Calma family hotel room proposal for the INTERCIDEC 2026 Awards in collaboration with Noordstudio_"
+			"mediaId": "projects/calma/cover",
+			"alt": "Calma family hotel room proposal presented with Noordstudio_ for the INTERCIDEC 2026 Awards"
 		},
 		{
 			"_template": "details",
 			"title": "Calma",
-			"subtitle": "Design for a family hotel room conceived to be enjoyed with family or friends, where sharing comes naturally and resting does too. In collaboration with Noordstudio_",
-			"category": "INTERCIDEC 26 COMPETITION",
-			"categoryLabel": "CATEGORY"
+			"subtitle": "Design for a 50 m² family hotel room where sharing comes naturally and resting does too. Proposal presented with Noordstudio_ and awarded 2nd Honorable Mention at the INTERCIDEC 2026 Awards: Family Room Experience.",
+			"category": "INTERCIDEC 2026 COMPETITION",
+			"categoryLabel": "CATEGORY",
+			"area": "50 m²",
+			"areaLabel": "AREA",
+			"services": "Spatial concept, Interior design",
+			"servicesLabel": "SERVICES"
 		},
 		{
 			"_template": "text",
 			"variant": "brief",
-			"title": "Coming soon",
+			"title": "THE PROJECT",
 			"body": {
 				"type": "root",
 				"children": [
@@ -35,7 +39,7 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "We are currently preparing the full case study for Calma, awarded 2nd Honorable Mention at the INTERCIDEC 2026 Awards (Family Room Experience), developed in collaboration with Noordstudio_."
+								"text": "Calma is the concept for a family hotel room designed to be enjoyed with family or friends, where sharing comes naturally and resting does too."
 							}
 						]
 					},
@@ -44,12 +48,175 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "We will share the complete concept, floor plans, and design details very soon. If you have a hospitality or commercial project in mind, we’d love to hear about it."
+								"text": "The goal: to design a shared room that encourages togetherness without giving up privacy, offering every guest their own space and a level of comfort beyond their own home."
 							}
 						]
 					}
 				]
 			}
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "BUSINESS NEEDS",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Create a stay for families, especially those with young children, as well as guests travelling in groups. This approach targets a high-demand segment, supporting occupancy and maximizing revenue per available room (RevPAR)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "text",
+			"variant": "concept",
+			"title": "CONCEPT AND IDENTITY",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "We place Calma in the Mediterranean, bringing its essence into the space through the light, materials and textures of the coast."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Calma aims to convey serenity and sophistication. The design builds a tactile experience around a vibrant colour palette (greens, browns, beiges and magentas) with brushed steel accents."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Materiality and contrast: natural wood brings warmth to the sleeping areas, while stained wood defines shared spaces. Artisanal materials such as terracotta and limewash are paired with technical solutions for durability and easy cleaning, and flame-retardant, washable textiles by Vescom and Glamora."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 3,
+			"images": [
+				{
+					"mediaId": "projects/calma/materiales",
+					"alt": "Calma materials and colour palette"
+				},
+				{
+					"mediaId": "projects/calma/1",
+					"alt": "Overall view of Calma shared space"
+				}
+			]
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "SPATIAL STRATEGY",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "CALMA proposes a layout focused on flexibility, connectivity and comfort, organized around two main longitudinal axes that create an intuitive movement system. Circulation starts from the two bedrooms and responds to their relationship with the central block containing the washbasin and bathroom."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "The layout follows a privacy gradient from left to right—from shared to private areas—and uses two independent routes to keep movement fluid and free of interference."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 2,
+			"images": [
+				{
+					"mediaId": "projects/calma/plan",
+					"alt": "Calma family room layout plan"
+				},
+				{
+					"mediaId": "projects/calma/ejes",
+					"alt": "Circulation and axis diagram for the Calma proposal"
+				}
+			]
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "LAYOUT AND COMFORT",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "From one end to the other, the home moves from family gathering spaces (above) toward the more private area: the master suite shown in the lower plan."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "The flexible relationship between the central bedroom and shared area connects both spaces without compromising privacy, adapting to different situations, families and groups."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "The central block is divided into a toilet room and bathroom to make routines faster through simultaneous use. The toilet room connects to the hallway, whose enveloping design separates the sleeping area from the shared area, while the bathroom is directly accessible from both bedrooms. Layered lighting creates a calm atmosphere as night falls in the master bedroom."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 2,
+			"images": [
+				{
+					"mediaId": "projects/calma/23",
+					"alt": "Storage solutions in the Calma suite"
+				},
+				{
+					"mediaId": "projects/calma/24",
+					"alt": "Calma integrated wardrobe and storage"
+				}
+			]
 		},
 		{
 			"_template": "callout",

@@ -1,10 +1,10 @@
 {
 	"title": "Calma",
-	"description": "Disseny per a una habitació familiar d’hotel concebuda per gaudir en família o entre amics, on compartir és fàcil, i descansar també. En col·laboració amb Noordstudio_",
+	"description": "Disseny d’una habitació familiar d’hotel de 50 m² on compartir és fàcil i descansar també. Proposta presentada amb Noordstudio_ i guardonada amb el 2n Accèssit als Premis INTERCIDEC 2026: Family Room Experience.",
 	"slug": "calma",
 	"publishDate": "2026-03-01T00:00:00.000Z",
 	"tags": [
-		"Concurs INTERCIDEC 26"
+		"Concurs INTERCIDEC 2026"
 	],
 	"showTags": true,
 	"featured": false,
@@ -13,20 +13,24 @@
 		{
 			"_template": "media",
 			"variant": "banner",
-			"mediaId": "projects/index/calma-hero",
-			"alt": "Habitació familiar d’hotel Calma, proposta per al concurs INTERCIDEC 2026 en col·laboració amb Noordstudio_"
+			"mediaId": "projects/calma/cover",
+			"alt": "Habitació familiar d’hotel Calma, proposta presentada amb Noordstudio_ per als Premis INTERCIDEC 2026"
 		},
 		{
 			"_template": "details",
 			"title": "Calma",
-			"subtitle": "Disseny per a una habitació familiar d’hotel concebuda per gaudir en família o entre amics, on compartir és fàcil, i descansar també. En col·laboració amb Noordstudio_",
-			"category": "CONCURS INTERCIDEC 26",
-			"categoryLabel": "CATEGORIA"
+			"subtitle": "Disseny d’una habitació familiar d’hotel de 50 m² on compartir és fàcil i descansar també. Proposta presentada amb Noordstudio_ i guardonada amb el 2n Accèssit als Premis INTERCIDEC 2026: Family Room Experience.",
+			"category": "CONCURS INTERCIDEC 2026",
+			"categoryLabel": "CATEGORIA",
+			"area": "50 m²",
+			"areaLabel": "SUPERFÍCIE",
+			"services": "Concepte espacial, Disseny d’interiors",
+			"servicesLabel": "SERVEIS"
 		},
 		{
 			"_template": "text",
 			"variant": "brief",
-			"title": "Pròximament",
+			"title": "EL PROJECTE",
 			"body": {
 				"type": "root",
 				"children": [
@@ -35,7 +39,7 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "Estem preparant el cas d’estudi complet de Calma, projecte guardonat amb el 2n Accèssit als Premis INTERCIDEC 2026 (Family Room Experience), desenvolupat en col·laboració amb Noordstudio_."
+								"text": "Calma és el concepte d’una habitació familiar d’hotel concebuda per gaudir en família o entre amics, on compartir és fàcil i descansar també."
 							}
 						]
 					},
@@ -44,12 +48,175 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "Molt aviat compartirem la memòria completa, els plànols i els detalls d’aquesta proposta. Si tens un projecte hoteler o comercial entre mans, ens encantarà conèixer-lo."
+								"text": "L’objectiu: dissenyar una habitació compartida que afavoreixi la convivència sense renunciar a la intimitat, oferint a cada hoste un espai propi i una experiència de confort superior a la de casa seva."
 							}
 						]
 					}
 				]
 			}
+		},
+		{
+			"_template": "text",
+			"variant": "brief",
+			"title": "NECESSITATS DE NEGOCI",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Resoldre l’estada per a famílies, especialment amb fills menors, així com per a hostes que viatgen en grup. Aquest enfocament permet captar un segment d’alta demanda, impulsant l’ocupació i maximitzant la rendibilitat per habitació (RevPAR)."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "text",
+			"variant": "concept",
+			"title": "CONCEPTE I IDENTITAT",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Situem Calma a la Mediterrània, l’essència de la qual traslladem a l’espai a través de la llum, els materials i les textures pròpies del litoral."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Calma vol transmetre serenitat i sofisticació. El disseny construeix una experiència tàctil basada en una paleta cromàtica vibrant (verds, marrons, beixos i magentes) amb accents d’acer raspallat."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Materialitat i contrast: la fusta natural aporta calidesa a les zones de descans, mentre que la fusta tenyida defineix els espais compartits. Es combinen materials artesanals, com la terracota i la pintura a la calç, amb solucions tècniques d’alta resistència, fàcil neteja i tèxtils ignífugs i rentables de Vescom i Glamora."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 3,
+			"images": [
+				{
+					"mediaId": "projects/calma/materiales",
+					"alt": "Materials i paleta cromàtica de Calma"
+				},
+				{
+					"mediaId": "projects/calma/1",
+					"alt": "Vista general de l’espai compartit de Calma"
+				}
+			]
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "ESTRATÈGIA ESPACIAL",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "CALMA planteja una distribució centrada en la flexibilitat, la connectivitat i el confort, organitzada sobre dos grans eixos longitudinals connectors que creen un sistema de moviment intuïtiu. La circulació s’estudia des del punt de partida dels dos dormitoris i queda marcada per la relació que mantenen amb el bloc central comprès pel lavabo i la zona de bany."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La distribució s’articula mitjançant un gradient de privacitat que va d’esquerra a dreta —de l’àrea comuna a la zona privada— i es materialitza amb dos circuits de pas independents que garanteixen una circulació fluida i sense interferències."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 2,
+			"images": [
+				{
+					"mediaId": "projects/calma/plan",
+					"alt": "Plànol de distribució de l’habitació familiar Calma"
+				},
+				{
+					"mediaId": "projects/calma/ejes",
+					"alt": "Esquema de circulació i eixos de la proposta Calma"
+				}
+			]
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "DISTRIBUCIÓ I CONFORT",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "D’un extrem a l’altre, l’habitatge evoluciona des dels espais de convivència familiar (a dalt) cap a l’àmbit més reservat: la suite principal, visible al plànol inferior."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La relació flexible entre el dormitori central i la zona compartida permet connectar tots dos espais sense comprometre la intimitat dels seus ocupants, adaptant-se així a diferents situacions, tipus de famílies i grups."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "El bloc central es divideix en lavabo i bany per agilitzar les rutines mitjançant l’ús simultani. El lavabo connecta amb el passadís —l’estètica envoltant del qual delimita la zona de descans respecte de l’àrea comuna—, mentre que el bany disposa d’accés directe des de tots dos dormitoris. Les diverses capes de llum ajuden a generar una atmosfera tranquil·la quan es fa fosc al dormitori principal."
+							}
+						]
+					}
+				]
+			}
+		},
+		{
+			"_template": "gallery",
+			"cols": 2,
+			"images": [
+				{
+					"mediaId": "projects/calma/23",
+					"alt": "Solucions d’emmagatzematge a la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/24",
+					"alt": "Armaris i emmagatzematge integrat de Calma"
+				}
+			]
 		},
 		{
 			"_template": "callout",
