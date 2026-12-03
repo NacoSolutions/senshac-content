@@ -123,7 +123,11 @@
 				},
 				{
 					"mediaId": "projects/calma/1",
-					"alt": "Vista general del espacio compartido de Calma"
+					"alt": "Zona de tocador y vestidor integrados en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/23",
+					"alt": "Zona de convivencia familiar con salón y comedor en Calma"
 				}
 			]
 		},
@@ -255,12 +259,28 @@
 			"cols": 2,
 			"images": [
 				{
-					"mediaId": "projects/calma/23",
-					"alt": "Soluciones de almacenamiento en la suite Calma"
+					"mediaId": "projects/calma/room-2026-11-24",
+					"alt": "Bañera junto a un ventanal con vistas verdes en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/4",
+					"alt": "Lavabo, espejo circular y aseo integrado en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/18",
+					"alt": "Vestidor integrado de madera en la suite Calma"
 				},
 				{
 					"mediaId": "projects/calma/24",
-					"alt": "Armarios y almacenaje integrado de Calma"
+					"alt": "Dormitorio principal con iluminación cálida en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/room-2026-11-20",
+					"alt": "Ducha doble de efecto lluvia en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/25",
+					"alt": "Dormitorio principal con luz natural en la suite Calma"
 				}
 			]
 		},
