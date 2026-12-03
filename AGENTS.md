@@ -75,3 +75,37 @@ defense in depth, gentle coding, token economy, and llm-shorthand. Load
 `seeds-cli`, `mulch-cli`, `warren-operations`, and
 `verification-before-completion` skills for tracker, expertise, Warren, and
 completion work. Load role-specific skills for the implementation surface.
+
+## InDesign-to-media workflow
+
+For project media derived from an owner-provided InDesign document:
+
+1. Fetch the owner-linked `.indd` from the approved SFTP location into a dated
+   scratch directory. Keep source documents and generated files out of Git.
+2. Convert `.indd` to `.idml` with the `designcraft-cli` command line; use the
+   command line rather than the Designcraft GUI. Export a PDF when a visual
+   reference helps review the source.
+3. Inspect the IDML archive to extract its text, section order, and
+   `LinkResourceURI` values. Use those links to locate and download only assets
+   linked by the project. Rasterize linked plan PDFs with `pdftoppm` at 300 DPI
+   when image media is needed.
+4. Stage source assets under stable media IDs, then process the image tree
+   with `senshac-media-runner`'s `images` operation and verify the complete
+   output. Expect AVIF and WebP variants at widths 320, 480, 640, 768, 1024,
+   1280, and 1920. Follow the runner's
+   [operations contract](https://github.com/NacoSolutions/senshac-media-runner/blob/main/docs/media-runner-contract.md)
+   for pinned runner, mounts, commands, and transfer operations.
+5. Upload and check the output with the runner's explicit `upload` and
+   `verify-r2` operations against `senshac-media-prod`. Scope R2 credentials to
+   transfer operations only; local processing receives no cloud credentials.
+   The historical Wrangler profile flow is an owner-authorized fallback: the
+   owner refreshed `estercobles` with `wrangler auth create estercobles` before
+   use. A parallel `xargs -P 8` upload had one failed object that needed an
+   individual retry, so a batch exit status or a few URL spot-checks cannot
+   establish completeness.
+6. Before merging or auto-merging content, verify every expected output and
+   every referenced public media key. If credentials are unavailable, stop
+   before merge so content cannot publish broken media URLs. Keep `.indd`,
+   `.idml`, source PDFs, and generated variants out of Git. A content merge
+   dispatches deployment through the existing workflow; verify the live route
+   after deployment.
