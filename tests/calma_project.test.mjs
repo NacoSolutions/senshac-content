@@ -24,8 +24,19 @@ test("Calma case study follows the source structure and stays localized", async 
 			block._template === "gallery" ? block.images.map(({ mediaId }) => mediaId) : [],
 		);
 		expect(mediaIds).toEqual([
-			"projects/calma/materiales", "projects/calma/1", "projects/calma/plan",
-			"projects/calma/ejes", "projects/calma/23", "projects/calma/24",
+			"projects/calma/materiales", "projects/calma/1", "projects/calma/23",
+			"projects/calma/plan", "projects/calma/ejes", "projects/calma/room-2026-11-24",
+			"projects/calma/4", "projects/calma/18", "projects/calma/24",
+			"projects/calma/room-2026-11-20", "projects/calma/25",
+		]);
+		const galleries = page.blocks.filter((block) => block._template === "gallery");
+		expect(galleries.map(({ images }) => images.map(({ mediaId }) => mediaId))).toEqual([
+			["projects/calma/materiales", "projects/calma/1", "projects/calma/23"],
+			["projects/calma/plan", "projects/calma/ejes"],
+			[
+				"projects/calma/room-2026-11-24", "projects/calma/4", "projects/calma/18",
+				"projects/calma/24", "projects/calma/room-2026-11-20", "projects/calma/25",
+			],
 		]);
 	}
 
