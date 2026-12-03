@@ -19,12 +19,12 @@
 		{
 			"_template": "details",
 			"title": "Calma",
-			"subtitle": "Diseño de una habitación familiar de hotel de 50 m² donde compartir es fácil y descansar también. Propuesta presentada con Noordstudio_ y galardonada con el 2º Accésit en los Premios INTERCIDEC 2026: Family Room Experience.",
+			"subtitle": "La convivencia en equilibrio. 2º ACCÉSIT / PREMIOS INTERCIDEC 2026: Family Room Experience.",
 			"category": "CONCURSO INTERCIDEC 2026",
 			"categoryLabel": "CATEGORÍA",
 			"area": "50 m²",
-			"areaLabel": "SUPERFICIE",
-			"services": "Concepto espacial, Diseño de interiores",
+			"areaLabel": "",
+			"services": "HABITACIÓN FAMILIAR DE HOTEL / 50 m² · Propuesta presentada con noordstudio_",
 			"servicesLabel": "SERVICIOS"
 		},
 		{
@@ -137,6 +137,24 @@
 						"children": [
 							{
 								"type": "text",
+								"text": "De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
 								"text": "CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo. La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño."
 							}
 						]
@@ -179,25 +197,7 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"children": [
-							{
-								"type": "text",
-								"text": "La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"children": [
-							{
-								"type": "text",
-								"text": "El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios. Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
+								"text": "Arriba: El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios.\n\nAbajo: Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
 							}
 						]
 					}
