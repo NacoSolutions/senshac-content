@@ -216,7 +216,34 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "Arriba: El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios.\n\nAbajo: Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
+								"text": "Arriba:"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Abajo:"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
 							}
 						]
 					}

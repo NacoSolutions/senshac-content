@@ -61,6 +61,11 @@ test("Calma case study follows the source structure and stays localized", async 
 		"La distribución se articula así mediante un gradiente de privacidad que va de izquierda a derecha —del área común a la zona privada— y se materializa con dos circuitos de paso independientes que garantizan una circulación fluida y sin interferencias.",
 	]);
 	expect(distribution.body.children[0].children[0].text).toBe("La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos.");
-	expect(distribution.body.children[1].children[0].text).toContain("Arriba: El bloque central se divide en aseo y baño");
-	expect(distribution.body.children[1].children[0].text).toContain("\n\nAbajo: Las diversas capas de luz");
+	expect(distribution.body.children.map((paragraph) => paragraph.children[0].text)).toEqual([
+		"La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos.",
+		"Arriba:",
+		"El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios.",
+		"Abajo:",
+		"Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal.",
+	]);
 });
