@@ -73,7 +73,7 @@ test("studio pages include the localized founder story, recognitions, and contac
 		es: {
 			label: "Ester, sin hache",
 			intro: "Soy Ester",
-			statement: "Comunica,\nCautiva,\nConecta.",
+			statement: "Comunica, Cautiva, Conecta.",
 		},
 		ca: {
 			label: "Ester, sense hac",
