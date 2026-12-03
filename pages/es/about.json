@@ -5,7 +5,7 @@
 	"blocks": [
 		{
 			"label": "Ester, sin hache",
-			"statement": "Comunica,\nCautiva,\nConecta.",
+			"statement": "Comunica, Cautiva, Conecta.",
 			"mediaId": "reference-intake/conocenos/ester",
 			"placeholderLabel": "Retrato del estudio pendiente",
 			"_template": "statement",
@@ -26,7 +26,7 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "Soy Ester -sin esa «h» que casi todo el mundo se empeña en ponerme- y me he pasado media vida repitiendo la misma frase: «Ester, sin hache»."
+								"text": "Soy Ester —sin esa «h» que casi todo el mundo se empeña en ponerme— y me he pasado media vida repitiendo la misma frase: «Ester, sin hache»."
 							}
 						]
 					},
@@ -131,7 +131,7 @@
 			"_template": "text",
 			"title": "¿POR QUÉ TRABAJAR CON SENS*HAC?",
 			"headingLevel": "h2",
-			"body": "Destacamos por el trato personal, de tú a tú, y por nuestra capacidad técnica para crear narrativas de marca únicas, trasladando tu esencia al espacio sin diluirla. Lo logramos formando un equipo de especialistas a la medida de tu proyecto. Actuamos de puente entre todas las disciplinas y agentes; así, al contar con un único interlocutor, garantizamos que cada decisión de diseño responda a los objetivos de tu negocio."
+			"body": "Destacamos por el trato personal y por nuestra capacidad técnica para crear espacios de marca únicos, trasladando tu esencia al espacio sin diluirla. Lo logramos integrando las necesidades de tu negocio en el espacio. Actuamos de puente entre todas las disciplinas y agentes; así, al contar con un único interlocutor, garantizamos que cada decisión de diseño responda a los objetivos de tu negocio."
 		},
 		{
 			"_template": "showcase",
