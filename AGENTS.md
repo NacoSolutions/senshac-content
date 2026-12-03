@@ -18,6 +18,36 @@ workflow in `senshac-web`.
 - Use focused branches and pull requests; never edit `main` directly.
 - During transition, canonical Seeds/Terrarium state remains in `NacoSolutions/senshac`.
 
+## Media uploads
+
+Use `senshac-media-runner` to process and publish media; keep only `mediaId`
+references in this repository. Run `object` (or `images`, `video`, `font`) and
+`verify /work/output` in rootless Podman without cloud credentials. Use the
+[image guide](https://github.com/NacoSolutions/senshac-media-runner/blob/main/docs/media-runner-image.md)
+and [command contract](https://github.com/NacoSolutions/senshac-media-runner/blob/main/docs/media-runner-contract.md)
+for mounts and image pinning. For raw R2 objects, follow the runner's
+[`process-media.yml`](https://github.com/NacoSolutions/senshac-media-runner/blob/main/.github/workflows/process-media.yml)
+workflow.
+
+For an authorized upload, mount only the locally verified output tree. Set
+`SENSHAC_MEDIA_RUNNER_IMAGE` to the verified image digest and pass the R2
+S3-compatible credentials only at runtime:
+
+```sh
+podman run --rm --userns=keep-id \
+  -v "$PWD/output:/work/output:ro" \
+  -e CLOUDFLARE_ACCOUNT_ID -e R2_ACCESS_KEY_ID -e R2_SECRET_ACCESS_KEY \
+  "$SENSHAC_MEDIA_RUNNER_IMAGE" upload /work/output senshac-media-prod
+```
+
+With Cloudflare API access instead of S3 credentials, upload only already
+processed, locally verified files using `wrangler r2 object put --remote`.
+Preserve each relative object key and set its `--content-type` and
+`--cache-control` metadata. Verify uploaded objects with the runner's
+`verify-r2 /work/output senshac-media-prod` (same runtime credentials and mount
+as `upload`) or independently check the expected public CDN URLs before
+publishing `mediaId` references.
+
 ## Repository tooling
 
 This repository uses the pinned Seeds (`sd`) and Mulch (`ml`) tooling. At the start of a session, run `sd prime` for tracker context, then `sd ready` to inspect unblocked work. Run `ml prime` to load repository expertise before making changes. Before finishing, preserve useful setup or workflow knowledge with `ml record <domain> --type <convention|pattern|failure|decision|reference|guide> --description "..."`.
