@@ -6,15 +6,19 @@ const readCalma = async (locale) =>
 		await readFile(new URL(`../projects/${locale}/calma.json`, import.meta.url), "utf8"),
 	);
 
+const expectedOrder = ["media", "details", "text", "text", "text", "gallery", "text", "gallery", "text", "gallery", "callout"];
+
 test("Calma case study follows the source structure and stays localized", async () => {
 	const pages = Object.fromEntries(
 		await Promise.all(["es", "ca", "en"].map(async (locale) => [locale, await readCalma(locale)])),
 	);
-	const expectedOrder = ["media", "details", "text", "text", "text", "gallery", "text", "gallery", "text", "gallery", "callout"];
 	for (const [locale, page] of Object.entries(pages)) {
-		expect(page.blocks.map(({ _template }) => _template)).toEqual(expectedOrder);
+		const localeOrder = locale === "es"
+			? ["media", "details", "text", "text", "text", "gallery", "text", "text", "gallery", "text", "gallery", "callout"]
+			: expectedOrder;
+		expect(page.blocks.map(({ _template }) => _template)).toEqual(localeOrder);
 		expect(page.blocks[0].mediaId).toBe("projects/calma/cover");
-		expect(page.blocks[1].area).toBe("50 m²");
+		if (locale !== "es") expect(page.blocks[1].area).toBe("50 m²");
 		expect(page.blocks.at(-1).link).toBe(`/${locale}/contact?mode=guided`);
 		const mediaIds = page.blocks.flatMap((block) =>
 			block._template === "gallery" ? block.images.map(({ mediaId }) => mediaId) : [],
@@ -24,7 +28,39 @@ test("Calma case study follows the source structure and stays localized", async 
 			"projects/calma/ejes", "projects/calma/23", "projects/calma/24",
 		]);
 	}
-	expect(pages.es.blocks[2].body.children[0].children[0].text).toContain("Calma es el concepto");
+
+	const spanish = pages.es;
+	const spanishOrder = [
+		"media", "details", "text", "text", "text", "gallery", "text", "text", "gallery", "text", "gallery", "callout",
+	];
+	expect(spanish.blocks.map(({ _template }) => _template)).toEqual(spanishOrder);
+	expect(spanish.blocks[2].body.children[0].children[0].text).toContain("Calma es el concepto");
 	expect(pages.ca.blocks[2].body.children[0].children[0].text).toContain("Calma és el concepte");
 	expect(pages.en.blocks[2].body.children[0].children[0].text).toContain("Calma is the concept");
+
+	const details = spanish.blocks[1];
+	expect(details.subtitle).toBe("La convivencia en equilibrio. 2º ACCÉSIT / PREMIOS INTERCIDEC 2026: Family Room Experience.");
+	expect(details.services).toBe("HABITACIÓN FAMILIAR DE HOTEL / 50 m²");
+	expect(details.servicesLabel).toBe("");
+	expect(details.category).toBe("Propuesta presentada con noordstudio_");
+	expect(details.categoryLabel).toBe("");
+	expect(details.area).toBe("");
+	expect(details.areaLabel).toBe("");
+	expect(details.location).toBe("");
+	expect(details.locationLabel).toBe("");
+
+	const intro = spanish.blocks[6];
+	const strategy = spanish.blocks[7];
+	const distribution = spanish.blocks[9];
+	expect(intro.title).toBeUndefined();
+	expect(intro.body.children[0].children[0].text).toBe("De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior.");
+	expect(strategy.title).toBe("ESTRATEGIA ESPACIAL");
+	expect(strategy.body.children.map((paragraph) => paragraph.children[0].text)).toEqual([
+		"CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo.",
+		"La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño.",
+		"La distribución se articula así mediante un gradiente de privacidad que va de izquierda a derecha —del área común a la zona privada— y se materializa con dos circuitos de paso independientes que garantizan una circulación fluida y sin interferencias.",
+	]);
+	expect(distribution.body.children[0].children[0].text).toBe("La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos.");
+	expect(distribution.body.children[1].children[0].text).toContain("Arriba: El bloque central se divide en aseo y baño");
+	expect(distribution.body.children[1].children[0].text).toContain("\n\nAbajo: Las diversas capas de luz");
 });
