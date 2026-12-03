@@ -20,12 +20,14 @@
 			"_template": "details",
 			"title": "Calma",
 			"subtitle": "La convivencia en equilibrio. 2º ACCÉSIT / PREMIOS INTERCIDEC 2026: Family Room Experience.",
-			"category": "CONCURSO INTERCIDEC 2026",
-			"categoryLabel": "CATEGORÍA",
-			"area": "50 m²",
+			"category": "HABITACIÓN FAMILIAR DE HOTEL / 50 m²",
+			"categoryLabel": "",
+			"area": "Propuesta presentada con noordstudio_",
 			"areaLabel": "",
-			"services": "HABITACIÓN FAMILIAR DE HOTEL / 50 m² · Propuesta presentada con noordstudio_",
-			"servicesLabel": "SERVICIOS"
+			"services": "",
+			"servicesLabel": "",
+			"location": "",
+			"locationLabel": ""
 		},
 		{
 			"_template": "text",
@@ -127,8 +129,6 @@
 		},
 		{
 			"_template": "text",
-			"variant": "strategy",
-			"title": "ESTRATEGIA ESPACIAL",
 			"body": {
 				"type": "root",
 				"children": [
@@ -140,13 +140,23 @@
 								"text": "De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior."
 							}
 						]
-					},
+					}
+				]
+			}
+		},
+		{
+			"_template": "text",
+			"variant": "strategy",
+			"title": "ESTRATEGIA ESPACIAL",
+			"body": {
+				"type": "root",
+				"children": [
 					{
 						"type": "p",
 						"children": [
 							{
 								"type": "text",
-								"text": "La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos."
+								"text": "CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo."
 							}
 						]
 					},
@@ -155,7 +165,7 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo. La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño."
+								"text": "La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño."
 							}
 						]
 					},
@@ -192,6 +202,15 @@
 			"body": {
 				"type": "root",
 				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos."
+							}
+						]
+					},
 					{
 						"type": "p",
 						"children": [
