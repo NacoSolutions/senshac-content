@@ -121,7 +121,11 @@
 				},
 				{
 					"mediaId": "projects/calma/1",
-					"alt": "Overall view of Calma shared space"
+					"alt": "Integrated vanity and wardrobe in the Calma suite"
+				},
+				{
+					"mediaId": "projects/calma/23",
+					"alt": "Family lounge and dining area in Calma"
 				}
 			]
 		},
@@ -209,12 +213,28 @@
 			"cols": 2,
 			"images": [
 				{
-					"mediaId": "projects/calma/23",
-					"alt": "Storage solutions in the Calma suite"
+					"mediaId": "projects/calma/room-2026-11-24",
+					"alt": "Bathtub beside a large window with green views in the Calma suite"
+				},
+				{
+					"mediaId": "projects/calma/4",
+					"alt": "Washbasin, circular mirror and toilet in the Calma suite"
+				},
+				{
+					"mediaId": "projects/calma/18",
+					"alt": "Integrated wooden dressing area in the Calma suite"
 				},
 				{
 					"mediaId": "projects/calma/24",
-					"alt": "Calma integrated wardrobe and storage"
+					"alt": "Master bedroom with warm lighting in the Calma suite"
+				},
+				{
+					"mediaId": "projects/calma/room-2026-11-20",
+					"alt": "Double rainfall shower in the Calma suite"
+				},
+				{
+					"mediaId": "projects/calma/25",
+					"alt": "Master bedroom in natural daylight in the Calma suite"
 				}
 			]
 		},
