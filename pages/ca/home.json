@@ -38,7 +38,7 @@
           "placeholderLabel": "Imatge pendent de confirmar",
           "imageAlt": "Interior de perruqueria dissenyada per Senshac."
         },{ "title": "IDENTITAT DE RUDE",
-          "link": "/ca/works/rude", "mediaId": "projects/rude/cover", "imageAlt": "Interior de la botiga RUDE, amb zona d’exposició i emprovadors." }]
+          "link": "/ca/works/rude", "mediaId": "projects/rude/brand-identity", "imageAlt": "Dona amb xiclet i el text RUDE." }]
 		},
 		{
 			"_template": "accordion",

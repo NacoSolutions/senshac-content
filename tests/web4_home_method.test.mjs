@@ -146,7 +146,7 @@ test("localized homepages follow the PDF order and preserve confirmed content", 
 		expect(page.blocks[4].items[1]).toMatchObject({
 			title: rudeTitles[locale],
 			link: "/" + locale + "/works/rude",
-			mediaId: "projects/rude/cover",
+			mediaId: "projects/rude/brand-identity",
 		});
 		expect(page.blocks[5]._template).toBe("accordion");
 		expect(page.blocks[5].items).toHaveLength(3);
