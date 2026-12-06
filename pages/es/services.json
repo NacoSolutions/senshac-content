@@ -152,7 +152,7 @@
 					"summary": "Antes de diseñar, analizamos tu marca y las necesidades de tu negocio y espacio para que todo trabaje en la misma dirección.",
 					"details": [
 						{
-							"label": "Auditoría de negocio",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -169,7 +169,7 @@
 							}
 						},
 						{
-							"label": "Viabilidad espacial",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -193,7 +193,7 @@
 					"summary": "Desarrollamos un concepto creativo alineado con tu marca y una estrategia espacial que mejora la experiencia del cliente, optimiza tu operativa e impulsa las ventas.",
 					"details": [
 						{
-							"label": "Identidad",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -210,7 +210,7 @@
 							}
 						},
 						{
-							"label": "Diseño de flujos",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -227,7 +227,7 @@
 							}
 						},
 						{
-							"label": "Diseño a medida y FF&E",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -242,23 +242,6 @@
 									}
 								]
 							}
-						},
-						{
-							"label": "Modelado 3D",
-							"text": {
-								"type": "root",
-								"children": [
-									{
-										"type": "p",
-										"children": [
-											{
-												"type": "text",
-												"text": "Representaciones digitales de alta fidelidad para visualizar y aprobar el espacio."
-											}
-										]
-									}
-								]
-							}
 						}
 					]
 				},
@@ -268,7 +251,7 @@
 					"summary": "Elaboramos la documentación técnica necesaria para llevar el proyecto de interiorismo a la realidad con control y coherencia.",
 					"details": [
 						{
-							"label": "Planos técnicos ejecutivos",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -285,7 +268,7 @@
 							}
 						},
 						{
-							"label": "Elaboración de presupuestos",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -300,23 +283,6 @@
 									}
 								]
 							}
-						},
-						{
-							"label": "Diseño técnico adaptado",
-							"text": {
-								"type": "root",
-								"children": [
-									{
-										"type": "p",
-										"children": [
-											{
-												"type": "text",
-												"text": "Adecuación del proyecto a los requisitos técnicos y normativos del local."
-											}
-										]
-									}
-								]
-							}
 						}
 					]
 				},
@@ -326,7 +292,7 @@
 					"summary": "Acompañamos la ejecución junto al jefe de obra e industriales para asegurar que el resultado final sea fiel al proyecto aprobado.",
 					"details": [
 						{
-							"label": "Un solo interlocutor",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -343,7 +309,7 @@
 							}
 						},
 						{
-							"label": "Supervisión en obra",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -360,7 +326,7 @@
 							}
 						},
 						{
-							"label": "Control de calidad final",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
