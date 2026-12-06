@@ -30,7 +30,7 @@ test("Spanish services cards match WEB SERVICES.indd names, copy, and actions", 
 	).toEqual([
 		{
 			title: "CONSULTORÍA ESTRATÉGICA",
-			text: "Sesión intensiva de 90 minutos por 295 € + IVA, con entrega de dosier 72h después.\nUna auditoría de tu espacio para detectar oportunidades y tomar decisiones estratégicas.",
+			text: "Sesión intensiva de 90 minutos con entrega de dosier 72h después.\nUna auditoría de tu espacio para detectar oportunidades y tomar decisiones estratégicas.",
 			action: "Agenda sesión ↗",
 			href: "/es/methods/consultation",
 		},
@@ -49,10 +49,10 @@ test("Spanish services cards match WEB SERVICES.indd names, copy, and actions", 
 	]);
 });
 
-test("Catalan and English strategic consultation cards state the 90-minute, 295 EUR offer", async () => {
+test("Catalan and English strategic consultation cards omit the price", async () => {
 	for (const [locale, title, offer] of [
-		["ca", "CONSULTORIA ESTRATÈGICA", "Sessió intensiva de 90 minuts per 295 € + IVA, amb lliurament de dossier 72 h després."],
-		["en", "STRATEGIC CONSULTATION", "An intensive 90-minute session for €295 + VAT, with a dossier delivered 72 hours later."],
+		["ca", "CONSULTORIA ESTRATÈGICA", "Sessió intensiva de 90 minuts amb lliurament de dossier 72 h després."],
+		["en", "STRATEGIC CONSULTATION", "An intensive 90-minute session with a dossier delivered 72 hours later."],
 	]) {
 		const page = JSON.parse(
 			await readFile(new URL(`../pages/${locale}/services.json`, import.meta.url), "utf8"),
@@ -62,5 +62,19 @@ test("Catalan and English strategic consultation cards state the 90-minute, 295 
 		);
 		const card = list?.items.find((item) => item.title === title);
 		expect(richText(card?.text).split("\n")[0]).toBe(offer);
+	}
+
+	for (const [locale, title] of [
+		["es", "CONSULTORÍA ESTRATÉGICA"],
+		["ca", "CONSULTORIA ESTRATÈGICA"],
+		["en", "STRATEGIC CONSULTATION"],
+	]) {
+		const page = JSON.parse(
+			await readFile(new URL(`../pages/${locale}/services.json`, import.meta.url), "utf8"),
+		);
+		const card = page.blocks
+			.find((block) => block._template === "list" && block.items?.some((item) => item.title === title))
+			?.items.find((item) => item.title === title);
+		expect(richText(card?.text)).not.toMatch(/\b(?:295|EUR|IVA|VAT)\b|€/i);
 	}
 });
