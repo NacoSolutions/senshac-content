@@ -1,7 +1,12 @@
 {
 	"title": "Services - Sens*Hac",
 	"description": "Our strategic interior design method, from brand and spatial diagnosis to opening.",
-	"chrome": { "header": { "scrolling": "transparent-dark", "atFinal": "opaque-light" } },
+	"chrome": {
+		"header": {
+			"scrolling": "transparent-dark",
+			"atFinal": "opaque-light"
+		}
+	},
 	"blocks": [
 		{
 			"_template": "showcase",
@@ -126,7 +131,20 @@
 			"imageAlt": "Samples of materials and finishes"
 		},
 		{
-			"intro": { "type": "root", "children": [{ "type": "h2", "children": [{ "type": "text", "text": "Step by step: from strategy to opening." }] }] },
+			"intro": {
+				"type": "root",
+				"children": [
+					{
+						"type": "h2",
+						"children": [
+							{
+								"type": "text",
+								"text": "Step by step: from strategy to opening."
+							}
+						]
+					}
+				]
+			},
 			"_template": "accordion",
 			"items": [
 				{
@@ -135,7 +153,7 @@
 					"summary": "Before designing, we analyse your brand and the needs of your business and space so everything works in the same direction.",
 					"details": [
 						{
-							"label": "Business audit",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -144,7 +162,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We identify commercial challenges and growth goals."
+												"text": "We assess brand perception, what works and what needs to improve in terms of operations and customer experience."
 											}
 										]
 									}
@@ -152,7 +170,7 @@
 							}
 						},
 						{
-							"label": "Spatial feasibility",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -161,7 +179,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We assess whether the premises can support your business model."
+												"text": "We develop a spatial strategy based on your business and brand needs."
 											}
 										]
 									}
@@ -176,7 +194,7 @@
 					"summary": "We develop a creative concept aligned with your brand and a spatial strategy that enhances customer experience, streamlines operations, and drives sales.",
 					"details": [
 						{
-							"label": "Identity",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -185,7 +203,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We bring your brand and values into the interior architecture."
+												"text": "We design the customer journey and a visual atmosphere that helps your business stand out and reflect its brand identity."
 											}
 										]
 									}
@@ -193,7 +211,7 @@
 							}
 						},
 						{
-							"label": "Flow design",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -202,7 +220,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We plan operations, the customer journey and key zones."
+												"text": "We complete the project by selecting furniture, lighting and materials, and designing bespoke pieces."
 											}
 										]
 									}
@@ -210,7 +228,7 @@
 							}
 						},
 						{
-							"label": "Bespoke design and FF&E",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -219,24 +237,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We develop furniture, lighting and material selections."
-											}
-										]
-									}
-								]
-							}
-						},
-						{
-							"label": "3D modelling",
-							"text": {
-								"type": "root",
-								"children": [
-									{
-										"type": "p",
-										"children": [
-											{
-												"type": "text",
-												"text": "High-fidelity visualisations help you review and approve the space."
+												"text": "We represent your space in 3D in great detail so you can visualise it and make decisions before implementation."
 											}
 										]
 									}
@@ -251,7 +252,7 @@
 					"summary": "We prepare the technical documentation needed to bring the interior design project to life with control and coherence.",
 					"details": [
 						{
-							"label": "Technical drawings",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -260,7 +261,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Detailed plans for contractors and trades."
+												"text": "Documentation and floor plans: We prepare a scope of works, general plans, construction details, a finishes schedule and any other applicable documentation."
 											}
 										]
 									}
@@ -268,7 +269,7 @@
 							}
 						},
 						{
-							"label": "Budget development",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -277,24 +278,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "A cost breakdown for materials, furniture and trades."
-											}
-										]
-									}
-								]
-							}
-						},
-						{
-							"label": "Adapted technical design",
-							"text": {
-								"type": "root",
-								"children": [
-									{
-										"type": "p",
-										"children": [
-											{
-												"type": "text",
-												"text": "We adapt the project to the premises’ technical and regulatory requirements."
+												"text": "Quantities and budgets: We prepare a bill of quantities and itemised budgets with our contractors and suppliers."
 											}
 										]
 									}
@@ -309,7 +293,7 @@
 					"summary": "We accompany execution alongside the site manager and trades to ensure the final result stays true to the approved project.",
 					"details": [
 						{
-							"label": "One point of contact",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -318,7 +302,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We coordinate communication between your needs and the technical team."
+												"text": "Single point of contact: We centralise communication between your needs, the project and the various teams involved in its delivery."
 											}
 										]
 									}
@@ -326,7 +310,7 @@
 							}
 						},
 						{
-							"label": "Site supervision",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -335,7 +319,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "Regular visits check technical details and finishes."
+												"text": "Site supervision and installation coordination through regular visits to check the correct execution of interior details, materials and finishes."
 											}
 										]
 									}
@@ -343,7 +327,7 @@
 							}
 						},
 						{
-							"label": "Final quality control",
+							"label": "",
 							"text": {
 								"type": "root",
 								"children": [
@@ -352,7 +336,7 @@
 										"children": [
 											{
 												"type": "text",
-												"text": "We verify quality and that the result reflects your brand vision."
+												"text": "Final quality control: We review the finished result to ensure the quality of execution and that the space reflects your brand identity."
 											}
 										]
 									}

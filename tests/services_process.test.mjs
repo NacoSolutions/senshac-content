@@ -2,16 +2,7 @@ import { expect, test } from "bun:test";
 import { readFile } from "node:fs/promises";
 
 test("Spanish services process accordion contains the expanded WEB SERVICES steps", async () => {
-	const page = JSON.parse(
-		await readFile(new URL("../pages/es/services.json", import.meta.url), "utf8"),
-	);
-	const process = page.blocks.find(
-		(block) =>
-			block._template === "accordion" &&
-			block.intro?.children?.[0]?.children?.[0]?.text?.startsWith("El paso a paso:"),
-	);
-
-	expect(process?.items.map((item) => item.details.map((detail) => detail.text.children[0].children[0].text).slice(0, [2, 3, 2, 3][Number(item.number) - 1]))).toEqual([
+	const expectedTexts = [
 		[
 			"Diagnóstico de la percepción de marca, qué funciona y qué debe mejorar en términos de operatividad y experiencia del cliente.",
 			"Elaboración de una estrategia espacial basada en las necesidades de tu negocio y marca.",
@@ -30,5 +21,26 @@ test("Spanish services process accordion contains the expanded WEB SERVICES step
 			"Supervisión obra y coordinamos montaje con visitas periódicas para comprobar la correcta ejecución de los detalles interiores, materiales y acabados.",
 			"Control de calidad final: Revisamos el resultado final para asegurar la calidad de la ejecución y la fidelidad del espacio a la identidad de tu marca.",
 		],
-	]);
+	];
+	const expectedCounts = [2, 3, 2, 3];
+
+	for (const locale of ["es", "ca", "en"]) {
+		const page = JSON.parse(
+			await readFile(new URL(`../pages/${locale}/services.json`, import.meta.url), "utf8"),
+		);
+		const process = page.blocks[4];
+
+		expect(process.items.map((item) => item.details.length)).toEqual(expectedCounts);
+		expect(process.items.flatMap((item) => item.details.map((detail) => detail.label))).toEqual(
+			Array(10).fill(""),
+		);
+
+		if (locale === "es") {
+			expect(
+				process.items.map((item) =>
+					item.details.map((detail) => detail.text.children[0].children[0].text),
+				),
+			).toEqual(expectedTexts);
+		}
+	}
 });
