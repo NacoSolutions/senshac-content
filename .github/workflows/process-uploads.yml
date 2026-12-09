@@ -1,0 +1,19 @@
+name: Process Sveltia uploads
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "uploads/**"
+
+jobs:
+  dispatch-media-runner:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch process-media to senshac-media-runner
+        env:
+          GH_TOKEN: ${{ secrets.MEDIA_RUNNER_DISPATCH_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/NacoSolutions/senshac-media-runner/dispatches \
+            -f event_type=process-media \
+            -f client_payload='{"source":"senshac-content/uploads"}'
