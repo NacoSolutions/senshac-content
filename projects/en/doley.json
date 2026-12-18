@@ -129,24 +129,8 @@
 			"cols": 3,
 			"images": [
 				{
-					"mediaId": "projects/doley/material-01-stucco",
-					"alt": "Rustic lime-mortar stucco"
-				},
-				{
-					"mediaId": "projects/doley/material-02-oak",
-					"alt": "Light natural oak wood finish"
-				},
-				{
-					"mediaId": "projects/doley/material-03-clay",
-					"alt": "Dusty pink clay plaster"
-				},
-				{
-					"mediaId": "projects/doley/material-04-steel",
-					"alt": "Brushed steel"
-				},
-				{
-					"mediaId": "projects/doley/material-05-terrazzo",
-					"alt": "Recycled plastic terrazzo-effect countertop by KIMO"
+					"mediaId": "projects/doley/material-board",
+					"alt": "Doley material board showing lime stucco, light oak, dusty pink clay, brushed steel and recycled terrazzo"
 				}
 			]
 		},

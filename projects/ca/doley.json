@@ -129,24 +129,8 @@
 			"cols": 3,
 			"images": [
 				{
-					"mediaId": "projects/doley/material-01-stucco",
-					"alt": "Estuc rústic amb morter de calç"
-				},
-				{
-					"mediaId": "projects/doley/material-02-oak",
-					"alt": "Acabat de fusta natural de roure clar"
-				},
-				{
-					"mediaId": "projects/doley/material-03-clay",
-					"alt": "Morter d'argila en tonalitat rosa empolsat"
-				},
-				{
-					"mediaId": "projects/doley/material-04-steel",
-					"alt": "Acer raspallat"
-				},
-				{
-					"mediaId": "projects/doley/material-05-terrazzo",
-					"alt": "Taulell de plàstic reciclat imitant el terratzo, de KIMO"
+					"mediaId": "projects/doley/material-board",
+					"alt": "Panell de materials de Doley amb estuc de calç, roure clar, argila rosa, acer raspallat i terratzo reciclat"
 				}
 			]
 		},

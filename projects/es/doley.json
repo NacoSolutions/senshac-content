@@ -129,24 +129,8 @@
 			"cols": 3,
 			"images": [
 				{
-					"mediaId": "projects/doley/material-01-stucco",
-					"alt": "Estuco rústico con mortero de cal"
-				},
-				{
-					"mediaId": "projects/doley/material-02-oak",
-					"alt": "Acabado de madera natural de roble claro"
-				},
-				{
-					"mediaId": "projects/doley/material-03-clay",
-					"alt": "Mortero de arcilla en tonalidad rosa empolvado"
-				},
-				{
-					"mediaId": "projects/doley/material-04-steel",
-					"alt": "Acero cepillado"
-				},
-				{
-					"mediaId": "projects/doley/material-05-terrazzo",
-					"alt": "Sobre de plástico reciclado imitando al terrazo, de KIMO"
+					"mediaId": "projects/doley/material-board",
+					"alt": "Panel de materiales de Doley con estuco de cal, roble claro, arcilla rosa, acero cepillado y terrazo reciclado"
 				}
 			]
 		},
