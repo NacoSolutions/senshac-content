@@ -1,0 +1,10 @@
+include = ["/workspace/common/main"]
+
+[scripts]
+validate = "bun scripts/validate_export.mjs"
+test = "bun test"
+lint = "bunx --bun biome check scripts tests"
+typecheck = "bun --check scripts/validate_export.mjs"
+
+[hooks]
+on_enter = "echo 'senshac-content development environment'; echo 'Run: bun install --frozen-lockfile'"

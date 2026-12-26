@@ -8,3 +8,5 @@ node_modules/
 .direnv/
 .engram/
 .wrangler/
+.den/.cache
+.den/.gc-root
