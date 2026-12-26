@@ -7,21 +7,20 @@ create no commits or pull requests in `senshac-web`.
 
 ## Development environment
 
-The repository uses [devenv](https://devenv.sh/) for its reproducible local
-shell. It supplies Bun and the repository's named checks directly, without
-requiring an external package-manager configuration.
+The repository uses [den](.den/den.toml) for its local environment. `.envrc`
+contains `use den`, and `.den/den.toml` includes `/workspace/common/main` for the
+shared workspace toolchain and Nix inputs.
 
 ```sh
-devenv shell
+direnv allow   # or: den trust allow
 bun install --frozen-lockfile
 bun run test
 bun run lint
 bun run typecheck
 ```
 
-The same checks are available as devenv scripts (`devenv shell test`,
-`devenv shell lint`, and `devenv shell typecheck`). `devenv.yaml` declares the
-Nix package source and `devenv.nix` is the single environment definition.
+The same checks are available as den scripts (`den task test`,
+`den task lint`, and `den task typecheck`).
 
 ## Ownership
 
