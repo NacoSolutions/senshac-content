@@ -19,13 +19,15 @@
 		{
 			"_template": "details",
 			"title": "Calma",
-			"subtitle": "Diseño de una habitación familiar de hotel de 50 m² donde compartir es fácil y descansar también. Propuesta presentada con Noordstudio_ y galardonada con el 2º Accésit en los Premios INTERCIDEC 2026: Family Room Experience.",
-			"category": "CONCURSO INTERCIDEC 2026",
-			"categoryLabel": "CATEGORÍA",
-			"area": "50 m²",
-			"areaLabel": "SUPERFICIE",
-			"services": "Concepto espacial, Diseño de interiores",
-			"servicesLabel": "SERVICIOS"
+			"subtitle": "La convivencia en equilibrio. 2º ACCÉSIT / PREMIOS INTERCIDEC 2026: Family Room Experience.",
+			"category": "Propuesta presentada con noordstudio_",
+			"categoryLabel": "",
+			"area": "",
+			"areaLabel": "",
+			"services": "HABITACIÓN FAMILIAR DE HOTEL / 50 m²",
+			"servicesLabel": "",
+			"location": "",
+			"locationLabel": ""
 		},
 		{
 			"_template": "text",
@@ -121,9 +123,30 @@
 				},
 				{
 					"mediaId": "projects/calma/1",
-					"alt": "Vista general del espacio compartido de Calma"
+					"alt": "Zona de tocador y vestidor integrados en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/23",
+					"alt": "Zona de convivencia familiar con salón y comedor en Calma"
 				}
 			]
+		},
+		{
+			"_template": "text",
+			"body": {
+				"type": "root",
+				"children": [
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior."
+							}
+						]
+					}
+				]
+			}
 		},
 		{
 			"_template": "text",
@@ -137,7 +160,16 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo. La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño."
+								"text": "CALMA plantea una distribución centrada en la flexibilidad, la conectividad y el confort, organizada sobre dos grandes ejes longitudinales conectores que crean un sistema de movimiento intuitivo."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "La circulación se estudia desde el punto de partida de los dos dormitorios y queda marcado por la relación que guardan con el bloque central comprendido por el lavabo y la zona de baño."
 							}
 						]
 					},
@@ -179,15 +211,6 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "De extremo a extremo, la vivienda evoluciona desde los espacios de convivencia familiar (arriba) hacia el ámbito más reservado: la suite principal, visible en el plano inferior."
-							}
-						]
-					},
-					{
-						"type": "p",
-						"children": [
-							{
-								"type": "text",
 								"text": "La relación flexible entre el dormitorio central y la zona compartida permite conectar ambos espacios sin comprometer la intimidad de sus ocupantes, adaptándose así a distintas situaciones, tipos de familias y grupos."
 							}
 						]
@@ -197,7 +220,34 @@
 						"children": [
 							{
 								"type": "text",
-								"text": "El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios. Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
+								"text": "Arriba:"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "El bloque central se divide en aseo y baño para agilizar rutinas a través del uso simultáneo. El aseo conecta con el pasillo —cuya estética envolvente delimita la zona de descanso respecto al área común—, mientras que el baño dispone de acceso directo desde ambos dormitorios."
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Abajo:"
+							}
+						]
+					},
+					{
+						"type": "p",
+						"children": [
+							{
+								"type": "text",
+								"text": "Las diversas capas de luz ayudan a generar una atmósfera tranquila cuando cae el sol en el dormitorio principal."
 							}
 						]
 					}
@@ -209,12 +259,28 @@
 			"cols": 2,
 			"images": [
 				{
-					"mediaId": "projects/calma/23",
-					"alt": "Soluciones de almacenamiento en la suite Calma"
+					"mediaId": "projects/calma/room-2026-11-24",
+					"alt": "Bañera junto a un ventanal con vistas verdes en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/4",
+					"alt": "Lavabo, espejo circular y aseo integrado en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/18",
+					"alt": "Vestidor integrado de madera en la suite Calma"
 				},
 				{
 					"mediaId": "projects/calma/24",
-					"alt": "Armarios y almacenaje integrado de Calma"
+					"alt": "Dormitorio principal con iluminación cálida en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/room-2026-11-20",
+					"alt": "Ducha doble de efecto lluvia en la suite Calma"
+				},
+				{
+					"mediaId": "projects/calma/25",
+					"alt": "Dormitorio principal con luz natural en la suite Calma"
 				}
 			]
 		},
