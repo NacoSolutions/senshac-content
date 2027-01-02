@@ -45,6 +45,6 @@ Build layers in the order you need them — the first time something gets past a
 
 ## Cross-references
 
-- Verification gate: <~/.llm/skills/verification-before-completion/SKILL.md>
+- Verification gate: run `bun run quality:content` (see `AGENTS.md` Verification).
 - Hook configuration in Claude Code: see `update-config` skill.
 - Multi-layer review chain: <~/.llm/skills/finishing-a-development-branch/SKILL.md>.
