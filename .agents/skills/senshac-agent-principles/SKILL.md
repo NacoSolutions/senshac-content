@@ -43,9 +43,9 @@ Read the smallest relevant surface, use focused commands, and report only the fi
 Use the repository tools and commands that apply to the task:
 
 ```bash
-sd prime
-sd ready
-ml prime
+seeds prime
+seeds ready
+mulch prime
 # inspect the named files
 # edit only the named guidance/configuration files
 # run the bounded validation

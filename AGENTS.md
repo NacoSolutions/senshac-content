@@ -50,7 +50,7 @@ publishing `mediaId` references.
 
 ## Repository tooling
 
-This repository uses the pinned Seeds (`sd`) and Mulch (`ml`) tooling. At the start of a session, run `sd prime` for tracker context, then `sd ready` to inspect unblocked work. Run `ml prime` to load repository expertise before making changes. Before finishing, preserve useful setup or workflow knowledge with `ml record <domain> --type <convention|pattern|failure|decision|reference|guide> --description "..."`.
+This repository uses the pinned Seeds (`seeds`) and Mulch (`mulch`) tooling. At the start of a session, run `seeds prime` for tracker context, then `seeds ready` to inspect unblocked work. Run `mulch prime` to load repository expertise before making changes. Before finishing, preserve useful setup or workflow knowledge with `mulch record <domain> --type <convention|pattern|failure|decision|reference|guide> --description "..."`.
 
 ## Verification
 
@@ -73,8 +73,8 @@ Use these curated role skills for focused work:
 
 Load `.agents/rules/` for Caveman ultra, direct execution, positive phrasing,
 defense in depth, gentle coding, token economy, and llm-shorthand. Load
-`instruction-specificity.md` when authoring agent guidance. Use the `sd`
-and `ml` CLIs documented in `docs/agents/issue-tracker.md` for tracker and
+`instruction-specificity.md` when authoring agent guidance. Use the `seeds`
+and `mulch` CLIs documented in `docs/agents/issue-tracker.md` for tracker and
 expertise work; run the gate in Verification before completion.
 Load role-specific skills for the implementation surface.
 
@@ -116,12 +116,12 @@ For project media derived from an owner-provided InDesign document:
 
 ### Issue tracker
 
-Issues, specs, and plans are tracked git-natively in Seeds (`sd`, `.seeds/`), analyzed and prioritized across dependency graphs with Terrarium (`tr` / `terrarium`), and paired with Mulch (`ml`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
+Issues, specs, and plans are tracked git-natively in Seeds (`seeds`, `.seeds/`), analyzed and prioritized across dependency graphs with Terrarium (`terrarium`), and paired with Mulch (`mulch`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `sd label` and ranked with `tr triage` / `tr priority`. See `docs/agents/triage-labels.md`.
+Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `seeds label` and ranked with `terrarium triage` / `terrarium priority`. See `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
-Single-context layout (`GLOSSARY.md` + `docs/adr/` at the repo root), paired with Mulch (`ml prime` / `ml query` / `ml record`) for structured conventions and decisions. See `docs/agents/domain.md`.
+Single-context layout (`GLOSSARY.md` + `docs/adr/` at the repo root), paired with Mulch (`mulch prime` / `mulch query` / `mulch record`) for structured conventions and decisions. See `docs/agents/domain.md`.
