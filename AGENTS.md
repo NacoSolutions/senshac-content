@@ -61,23 +61,21 @@ This repository uses the pinned Seeds (`sd`) and Mulch (`ml`) tooling. At the st
 
 ## Agent guidance
 
-For focused autonomous changes, follow [Bounded Warren Task](.agents/skills/bounded-warren-task/SKILL.md) and [Senshac Agent Principles](.agents/skills/senshac-agent-principles/SKILL.md). Use positive phrasing and specific instructions; apply defense in depth, gentle coding, direct execution, and token economy. Keep the named objective and files explicit, inspect the smallest relevant surface, preserve adjacent behavior, and verify with one bounded quality gate before committing.
+For focused autonomous changes, follow [Senshac Agent Principles](.agents/skills/senshac-agent-principles/SKILL.md). Use positive phrasing and specific instructions; apply defense in depth, gentle coding, direct execution, and token economy. Keep the named objective and files explicit, inspect the smallest relevant surface, preserve adjacent behavior, and verify with one bounded quality gate before committing.
 
 Use these curated role skills for focused work:
 
-- [Terrarium Triage](.agents/skills/terrarium-triage/SKILL.md) for selecting one owned, unblocked Seed from the canonical Senshac graph.
 - [Tina Content Migration](.agents/skills/tina-content-migration/SKILL.md) for localized editorial-content migration and export validation.
 - [Bun and Web Toolchain](.agents/skills/toolchain-bun-web/SKILL.md) for the pinned Bun setup, content checks, and generated-artifact contract.
 - [Security Review](.agents/skills/security-review/SKILL.md) for content, localization, export, and publishing-boundary changes.
-- [Terrarium Triage](.agents/skills/terrarium-triage/SKILL.md) for selecting one owned, unblocked Seed from the canonical Senshac graph.
 
 ## Portable rules and CLI skills
 
 Load `.agents/rules/` for Caveman ultra, direct execution, positive phrasing,
 defense in depth, gentle coding, token economy, and llm-shorthand. Load
-`instruction-specificity.md` when authoring agent guidance. Use the local
-`seeds-cli`, `mulch-cli`, and `warren-operations` skills for tracker,
-expertise, and Warren work; run the gate in Verification before completion.
+`instruction-specificity.md` when authoring agent guidance. Use the `sd`
+and `ml` CLIs documented in `docs/agents/issue-tracker.md` for tracker and
+expertise work; run the gate in Verification before completion.
 Load role-specific skills for the implementation surface.
 
 ## InDesign-to-media workflow
