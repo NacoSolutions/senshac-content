@@ -16,7 +16,7 @@ workflow in `senshac-web`.
 - Keep Cloudflare API tokens, Tina tokens, R2 keys, and Pages project
   configuration in their owning repositories/platform secrets.
 - Use focused branches and pull requests; never edit `main` directly.
-- During transition, canonical Seeds/Terrarium state remains in `NacoSolutions/senshac`.
+- During transition, canonical Seeds/Seeds state remains in `NacoSolutions/senshac`.
 
 ## Media uploads
 
@@ -116,11 +116,11 @@ For project media derived from an owner-provided InDesign document:
 
 ### Issue tracker
 
-Issues, specs, and plans are tracked git-natively in Seeds (`seeds`, `.seeds/`), analyzed and prioritized across dependency graphs with Terrarium (`terrarium`), and paired with Mulch (`mulch`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
+Issues, specs, and plans are tracked git-natively in Seeds (`seeds`, `.seeds/`), analyzed and prioritized across dependency graphs with Seeds (`seeds`), and paired with Mulch (`mulch`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `seeds label` and ranked with `terrarium triage` / `terrarium priority`. See `docs/agents/triage-labels.md`.
+Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `seeds label` and ranked with `seeds triage` / `seeds priority`. See `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
