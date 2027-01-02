@@ -45,7 +45,7 @@ Using the heaviest model for trivial tasks burns tokens with no quality gain.
 
 - Architecture and planning sessions where breadth matters more than cost.
 - Initial context gathering for an unfamiliar codebase (do this once, save the artifact, then implement in a fresh session — see <~/.llm/skills/writing-plans/SKILL.md>).
-- Verification gates before shipping (see <~/.llm/skills/verification-before-completion/SKILL.md>).
+- Verification gates before shipping: run `bun run quality:content` (see `AGENTS.md` Verification).
 
 ## Anti-patterns
 
